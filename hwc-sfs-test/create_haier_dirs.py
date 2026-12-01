@@ -6,6 +6,10 @@
   python -I create_haier_dirs.py <prefix> <lo> <hi>
       批量建 <prefix><lo>..<prefix><hi>，如 /x/dir 1 100 -> /x/dir1../x/dir100
 
+必改（每次测试前确认）:
+  下面的 REGION / TARGET_NAME 默认是 cn-north-4 / sfs-turbo-sandbox-test；
+  换盘或换区必须先改这两个常量，否则会操作默认那块盘，share_id 自动查。
+
 环境与前置:
   - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
       首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
@@ -15,7 +19,6 @@
       export HWC_SK=<SecretKey>
   - IAM 权限: SFS Turbo FullAccess
   - 网络: 能访问 iam.myhuaweicloud.com 与 sfs-turbo.<REGION>.myhuaweicloud.com
-  - 目标盘: 改下面 REGION / TARGET_NAME，share_id 自动查
 
 返回码:
   204 = 新建成功; 409 = 已存在（幂等，算成功）; 其它打印为 FAIL

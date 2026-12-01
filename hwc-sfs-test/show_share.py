@@ -6,6 +6,10 @@
   python -I show_share.py <share-name>
       指定盘名
 
+必改（每次测试前确认）:
+  REGION 默认 cn-north-4，换区改这里；盘名默认 sfs-turbo-sandbox-test，
+  换盘用命令行参数指定即可，不必改常量。
+
 环境与前置:
   - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
       首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
@@ -13,7 +17,6 @@
       export HWC_AK=<AccessKey>
       export HWC_SK=<SecretKey>
   - IAM 权限: SFS Turbo FullAccess 或 ReadOnlyAccess
-  - 换区: 改下面 REGION
 
 输出: JSON，含 id/name/status/size/share_type/az_name/vpc_id/subnet_id/
       security_group_id/export_location

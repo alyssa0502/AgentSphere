@@ -4,6 +4,10 @@
   python -I e2e_fsdir.py
       无参数，固定操作 /apitest_api_20261123 及其子目录
 
+必改（每次测试前确认）:
+  REGION / PID / SHARE 写死为 cn-southwest-2 的 sfs-turbo-sandbox；
+  换盘必须同时改这三个常量（该脚本不按盘名查 share_id）。
+
 环境与前置:
   - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
       首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
@@ -11,8 +15,6 @@
       export HWC_AK=<AccessKey>
       export HWC_SK=<SecretKey>
   - IAM 权限: SFS Turbo FullAccess（需要写权限）
-  - 盘: 写死 REGION/PID/SHARE（cn-southwest-2 的 sfs-turbo-sandbox），
-        换盘要同时改 PID 和 SHARE 两个常量
 
 注意: 会创建并删除测试目录，不适合当日常建删工具；仅用于验证 API 通路和权限
 """

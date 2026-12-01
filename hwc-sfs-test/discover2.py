@@ -4,6 +4,10 @@
   python -I discover2.py
       区域列表见下方 REGIONS，换区直接改这个列表
 
+必改（每次测试前确认）:
+  下面的 REGIONS 列表决定扫描哪些区域（默认 cn-southwest-2、cn-east-3）；
+  换区先改这个列表，否则会查错区域或漏查。
+
 环境与前置:
   - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
       首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt

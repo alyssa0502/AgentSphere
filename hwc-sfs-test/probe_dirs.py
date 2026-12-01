@@ -6,6 +6,10 @@
   python -I probe_dirs.py <single-path>
       探测单个路径，如 /haier/test5
 
+必改（每次测试前确认）:
+  下面的 REGION / TARGET_NAME 默认是 cn-north-4 / sfs-turbo-sandbox-test；
+  换盘或换区必须先改这两个常量，否则会查默认那块盘，share_id 自动查。
+
 环境与前置:
   - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
       首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
@@ -13,7 +17,6 @@
       export HWC_AK=<AccessKey>
       export HWC_SK=<SecretKey>
   - IAM 权限: SFS Turbo FullAccess 或 ReadOnlyAccess
-  - 目标盘: 改下面 REGION / TARGET_NAME，share_id 自动查
 
 限流与输出:
   ShowFsDir 限流 25 次/分钟，脚本自动按 2.6s 节流；100 个路径约 5 分钟
