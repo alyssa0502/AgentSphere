@@ -1,4 +1,20 @@
-"""List all cn-north-4 ECS and flag any that live in the SFS Turbo's VPC."""
+"""列出区域内的 ECS 及所在 VPC，用于排查 SFS Turbo 挂载网络问题，只读。
+
+用法:
+  python -I list_ecs.py
+
+环境与前置:
+  - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
+      首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+  - 环境变量（只从环境变量读，不落盘）:
+      export HWC_AK=<AccessKey>
+      export HWC_SK=<SecretKey>
+  - IAM 权限: ECS 读权限（如 ECS ReadOnlyAccess）
+  - 换区: 改下面 REGION；SFS 所在 VPC 改 SFS_VPC（用于标记同 VPC 机器）
+
+注意: SFS_VPC 是按 ECS addresses 的键名比较，若返回的是 VPC 名称而非 ID，
+      标记可能不出现，此时以输出中的 vpc= 列为准
+"""
 import json
 import os
 import urllib.request

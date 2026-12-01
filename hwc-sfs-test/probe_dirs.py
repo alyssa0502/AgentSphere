@@ -1,10 +1,24 @@
-"""Probe whether directories exist via ShowFsDir (there is NO list-dir API
-in SFS Turbo; this probes by name pattern, 25 req/min rate limit respected).
+"""探测 SFS Turbo 上的目录是否存在（逐路径调 ShowFsDir，无 list-dir 接口）。
 
-Usage:
-  python -I probe_dirs.py /haier/test 1 100      # probe /haier/test1..test100
-  python -I probe_dirs.py /haier/test5           # probe a single path
-Edit REGION / TARGET_NAME below to switch share."""
+用法:
+  python -I probe_dirs.py <prefix> <lo> <hi>
+      探测 <prefix><lo>..<prefix><hi>，如 /haier/test 1 100
+  python -I probe_dirs.py <single-path>
+      探测单个路径，如 /haier/test5
+
+环境与前置:
+  - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
+      首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+  - 环境变量（只从环境变量读，不落盘）:
+      export HWC_AK=<AccessKey>
+      export HWC_SK=<SecretKey>
+  - IAM 权限: SFS Turbo FullAccess 或 ReadOnlyAccess
+  - 目标盘: 改下面 REGION / TARGET_NAME，share_id 自动查
+
+限流与输出:
+  ShowFsDir 限流 25 次/分钟，脚本自动按 2.6s 节流；100 个路径约 5 分钟
+  输出 exists / missing / ERR 三组
+"""
 import json
 import os
 import sys

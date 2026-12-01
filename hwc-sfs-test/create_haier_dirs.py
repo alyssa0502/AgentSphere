@@ -1,7 +1,26 @@
-"""cn-north-4: find share 'sfs-turbo-sandbox-test', create dirs by pattern.
-Usage: python -I create_haier_dirs.py <prefix> <lo> <hi>
-       (creates <prefix><lo>..<prefix><hi>; 409 = already exist = idempotent ok)
-AK/SK from env only."""
+"""在 SFS Turbo 盘上创建目录（父目录自动递归创建，可重复执行）。
+
+用法:
+  python -I create_haier_dirs.py <path>
+      精确建一个路径，如 /deeptest/aaa/bbb/ccc
+  python -I create_haier_dirs.py <prefix> <lo> <hi>
+      批量建 <prefix><lo>..<prefix><hi>，如 /x/dir 1 100 -> /x/dir1../x/dir100
+
+环境与前置:
+  - Python 3.8+，依赖 huaweicloudsdkcore（见 requirements.txt）
+      首次使用: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+      （Ubuntu 24.04 直接 pip install 会被 PEP 668 拦截）
+  - 环境变量（只从环境变量读，不落盘）:
+      export HWC_AK=<AccessKey>
+      export HWC_SK=<SecretKey>
+  - IAM 权限: SFS Turbo FullAccess
+  - 网络: 能访问 iam.myhuaweicloud.com 与 sfs-turbo.<REGION>.myhuaweicloud.com
+  - 目标盘: 改下面 REGION / TARGET_NAME，share_id 自动查
+
+返回码:
+  204 = 新建成功; 409 = 已存在（幂等，算成功）; 其它打印为 FAIL
+  目录权限固定 755，uid/gid 默认 0
+"""
 import concurrent.futures
 import json
 import os
@@ -15,12 +34,18 @@ from huaweicloudsdkcore.signer.signer import Signer
 REGION = "cn-north-4"
 TARGET_NAME = "sfs-turbo-sandbox-test"
 HOST = f"sfs-turbo.{REGION}.myhuaweicloud.com"
-AK, SK = os.environ["HWC_AK"], os.environ["HWC_SK"]
 
-if len(sys.argv) != 4:
+# parse args first so a usage error never turns into KeyError on HWC_AK
+if len(sys.argv) == 2:                       # single exact path
+    TARGETS = [sys.argv[1]]
+elif len(sys.argv) == 4:                     # <prefix><lo>..<prefix><hi>
+    TARGETS = [f"{sys.argv[1]}{i}"
+               for i in range(int(sys.argv[2]), int(sys.argv[3]) + 1)]
+else:
     print(__doc__)
     sys.exit(2)
-PREFIX, LO, HI = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+
+AK, SK = os.environ["HWC_AK"], os.environ["HWC_SK"]
 
 
 def send(pid, method, path, body_dict=None, timeout=20):
@@ -64,27 +89,27 @@ share_id = s["id"]
 print(f"share = {s.get('name')}  id={share_id}  status={s.get('status')}  "
       f"size={s.get('size')}GB  type={s.get('share_type')}  az={s.get('az_name')}")
 
-# 3) create <prefix><lo>..<prefix><hi>
+# 3) create each target path
 created, existed, failed = 0, 0, []
 
 
-def mk(i):
-    path = f"{PREFIX}{i}"
+def mk(path):
     st, raw = send(pid, "POST", f"/v1/{pid}/sfs-turbo/shares/{share_id}/fs/dir",
                    {"path": path, "mode": 755})
-    return i, path, st, raw
+    return path, st, raw
 
 
 with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-    for i, path, st, raw in ex.map(mk, range(LO, HI + 1)):
+    for path, st, raw in ex.map(mk, TARGETS):
         if st == 204:
             created += 1
         elif st == 409:
             existed += 1
         else:
             failed.append((path, st, raw[:120]))
-        if (created + existed + len(failed)) % 500 == 0:
-            print(f"  progress: {created + existed + len(failed)}/{HI - LO + 1}")
+        done = created + existed + len(failed)
+        if done % 500 == 0:
+            print(f"  progress: {done}/{len(TARGETS)}")
 
 print(f"done: created(204)={created}  already_exist(409)={existed}  failed={len(failed)}")
 for path, st, raw in failed:
