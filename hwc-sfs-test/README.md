@@ -45,6 +45,23 @@ setx HWC_SK <SecretKey>
 注意：`HWC_AK=xxx` 单独写一行而不加 `export`，只存在于当前 shell，python 里会报
 `KeyError: 'HWC_AK'`。
 
+### 3) 每次测试前：确认/修改目标区域和盘名
+
+脚本把目标写死在头部，默认是 `cn-north-4` / `sfs-turbo-sandbox-test`。换盘或换区测试前，
+先改对应常量，否则会去操作默认那块盘：
+
+| 脚本 | 要改的常量 |
+|---|---|
+| `create_haier_dirs.py` | `REGION`、`TARGET_NAME` |
+| `delete_dirs.py` | `REGION`、`TARGET_NAME` |
+| `probe_dirs.py` | `REGION`、`TARGET_NAME` |
+| `discover2.py` | `REGIONS`（列表，可放多个区） |
+| `show_share.py` | `REGION`；盘名可用命令行参数临时指定，不必改常量 |
+| `e2e_fsdir.py` | `REGION`、`PID`、`SHARE`（写死 share_id，没有按名字查的逻辑） |
+| `list_ecs.py` | `REGION`、`SFS_VPC`（用于标记与 SFS 同 VPC 的机器） |
+
+share_id 不用填，除 `e2e_fsdir.py` 外都会按 `TARGET_NAME` 自动查。
+
 ## 脚本
 
 | 脚本 | 用途 |
@@ -135,7 +152,7 @@ SFS Turbo 没有“列目录”接口，只能按名字逐个调 ShowFsDir。该
 ### discover2.py — 盘点区域内的所有盘
 
 ```bash
-python -I discover2.py        # 换区改第 12 行 REGIONS 列表
+python -I discover2.py        # 换区改脚本头部的 REGIONS 列表
 ```
 
 先列 IAM projects，再对每个区域调 `shares/detail`，输出每个盘的
@@ -160,7 +177,7 @@ vpc_id / subnet_id / security_group_id / export_location。盘名不存在时会
 ### list_ecs.py — 列 ECS 及所在 VPC
 
 ```bash
-python -I list_ecs.py         # REGION 写死 cn-north-4，换区改第 10 行
+python -I list_ecs.py         # 换区改脚本头部的 REGION
 ```
 
 列出区域内所有 ECS 的 name / status / vpc / 内网 IP / EIP，并标记疑似与 SFS
