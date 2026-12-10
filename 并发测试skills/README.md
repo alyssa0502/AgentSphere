@@ -19,6 +19,8 @@
 
 服务器端配套脚本（四相串行驱动、多轮对照、IO/网络诊断，非 skill 本体、可选）在 `server-helpers/`。改进点全表与文件 MD5 校验见 `改良版20261210-README.md`。
 
+`agentsphere-burst-create/` 的 SKILL.md 同日按同一版式重写（**脚本零改动**）：新增「模板直拉 vs 快照引用：机制差异与着重测试点」「统计原理」两节，实测基线扩充至 11-25（含 100 台瞬时并发、同模板跨日波动），坑 8→11 条（新增 `--timeout` 默认 60s、引用文件时效、PowerShell `@文件` 引号）。
+
 ## 快速开始（agentsphere-demo venv）
 
 ```powershell
