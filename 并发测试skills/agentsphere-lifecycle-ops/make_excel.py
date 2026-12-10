@@ -36,9 +36,10 @@ def load_csv(path):
     return rows
 
 def classify(name, rows):
-    """返回 (ts, mode, scenario) 或 None。mode: serial/volley/burst/ttl；scenario: s1/s2/tpl"""
+    """返回 (ts, mode, scenario) 或 None。mode: serial/volley/burst/ttl；scenario: s1/s2/tpl
+    load（定速加载）/ phase（分相串行）CSV 由 load_excel.py / phase_excel.py 单独出报告，不参与场景对比"""
     m = TS_RE.search(name)
-    if not m or not rows:
+    if not m or not rows or "_load" in name or "_phase" in name:
         return None
     ts = m.group(1)
     phases = {r.get("phase", "") for r in rows}
@@ -81,6 +82,8 @@ def discover(base):
     out = {}
     for fn in os.listdir(base):
         if not (fn.startswith("lifecycle_ops_") and fn.endswith(".csv")):
+            continue
+        if "_load" in fn or "_phase" in fn:
             continue
         info = classify(fn, load_csv(os.path.join(base, fn)))
         if not info:

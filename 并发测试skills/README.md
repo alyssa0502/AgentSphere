@@ -13,6 +13,12 @@
 
 详细参数、坑表、新模板接入清单见各自 `SKILL.md`。
 
+## 改良版（2026-12-10）
+
+`agentsphere-lifecycle-ops/` 已更新为改良版（脚本至 12-03）：新增 **phase**（镜像×QPS 档位分相串行：create 定速→pause→connect→kill，出各段 P50/P90/P99/P100 与成功率）、**load**（定速加载、按秒分档）两种模式；create 时可挂 SFS Turbo（`--sfs-id/--sfs-path/--mount-point`）；业务就绪探针（`--health-url/--health-cmd`）与 aio 专用探针；pause/kill 限流重试与 `*.errors.csv` 全量错误留档；配套 `phase_excel.py` / `load_excel.py` / `e2e_all_requests.py`。SKILL.md 扩到 21 条实测坑。
+
+服务器端配套脚本（四相串行驱动、多轮对照、IO/网络诊断，非 skill 本体、可选）在 `server-helpers/`。改进点全表与文件 MD5 校验见 `改良版20261210-README.md`。
+
 ## 快速开始（agentsphere-demo venv）
 
 ```powershell

@@ -1,0 +1,38 @@
+# phase 模式镜像列表模板：复制为 images.txt 后填入你自己的镜像。
+# 用法：lifecycle_ops_bench.py --mode phase --images "@images.txt"
+#
+# 每行一个镜像，顺序即轮次顺序（镜像 A 的 10→50→100 QPS 各一轮，再镜像 B）。
+#   引用（模板ID 或 模板ID:快照ID）  [name=标签] [mount=挂载点] [health=URL] [health_cmd="沙箱内 shell"] [init_cmd="沙箱内 shell"]
+#                                   [start_cmd="应用启动命令"] [live=存活探针URL] [sfs_id=UUID或@文件] [sfs_root=共享根]
+#                                   [sfs_path=共享路径] [sfs_ro=1] [sfs_cred=1]
+#     name=        只用于显示（报告列头 / Excel 列头），缺省取模板 ID 前 8 位
+#     mount=       挂载探测的挂载点：轮询沙箱内 /proc/self/mountinfo 首次命中且为 rw 即"挂载完成"
+#                  不配 → 挂载段记 skipped，create→挂载完成 无样本（考核项！）
+#     health=      应用就绪探针 URL：沙箱内 curl 取状态码首次 200 即"业务就绪"（镜像里要有 curl）
+#                  ⚠ 必须是应用就绪口（如 /readyz：应用初始化完成后才 200），/healthz 这类存活口一直在 200，不能判业务就绪
+#     health_cmd=  自定义就绪探针（沙箱内 shell，exit 0 即就绪），优先于 health=
+#     init_cmd=    应用初始化命令：业务就绪 = 应用就绪——挂载命中后先同步执行一次（耗时计入就绪段，detail 记 init 耗时与结果），
+#                  再轮询就绪探针。如 anzhu 的 Codex 要靠 POST /internal/v1/runtime/init 才启动。须配 health=/health_cmd=
+#                  pause 后 connect 恢复默认不重跑（内存快照里应用状态还在）；--pause-drop-memory 冷启动自动重跑，--init-on-resume 强制重跑
+#     start_cmd=   应用启动命令：模板本身不带启动命令（create 后沙箱里只有 init + envd）时，由脚本写成 /tmp/.lifecycle_start.sh
+#                  用 setsid nohup 后台拉起，存活探针 live= 首次 200 记一段"应用启动"（detail 记 spawn 耗时 + pollN），再走 init_cmd/就绪。
+#                  模板自带启动命令的镜像不要配（会起两个进程抢端口）。须配 live=
+#                  恢复链默认 skipped(内存快照恢复应用仍在)；--pause-drop-memory 冷启动自动重跑，--start-on-resume 强制重跑
+#     live=        存活探针 URL（如 /healthz），只用于 start_cmd 之后判应用进程已起；就绪口在 init 前一直 503，不能当存活口
+#     sfs_id=      create 时挂载 SFS Turbo（官方 SDK「存储管理」的 metadata 方式，键 agentsandbox.storage.sfs）：
+#                  文件系统 UUID（控制台 SFS Turbo → 文件系统 ID），或 @文件 引用存着 UUID 的文件（读其首个非空行，
+#                  如 sfs_id=@/root/agentsphere/turbo-id.txt，UUID 不抄进配置）；命令行 --sfs-id 同样支持 @文件，给所有镜像兜底
+#     sfs_root=    共享根 shareRoot（须以 / 开头，默认 /）；sfs_path= 共享路径 sharePath（共享根下子路径，默认不传）
+#     sfs_ro=1     只读挂载；sfs_cred=1 注入会话临时凭证访问该文件系统
+#     ⚠ 配了 sfs_id 时 mount= 就是 mountDir，平台只允许 /home /mnt /data /tmp 之下（/aio、/data0/x 会被 400 拒绝）
+#       业务写死 /aio 的话，在镜像里做软链 ln -s /mnt/aio /aio，或把业务路径改到 /mnt/aio
+#     含空格的值要加引号：mount="/data/vol 1"；值内的双引号写成 \"（shlex 切分），如 init_cmd 里的 JSON
+92db8659-f980-4576-80ec-c7cf9b69348f:快照ID    name=imgA  mount=/home/gem   health=http://127.0.0.1:8091/health
+<镜像B模板ID>                                   name=imgB  mount="/data/vol 1"  health_cmd="curl -sf http://127.0.0.1:8080/ready"
+# create 时挂载 SFS Turbo 的写法（两镜像共用一个文件系统、各挂一个共享路径，UUID 从文件引用）：
+#f48c3ab8-c3e3-46a4-96a0-f99ba23ffde5  name=aio    mount=/mnt/aio          health=http://127.0.0.1:8091/health   sfs_id=@/root/agentsphere/turbo-id.txt  sfs_path=/aio
+# anzhu 新模板（2026-11-28 单台实跑通过，不挂载）：模板不带启动命令 → start_cmd 手动拉起 + live=/healthz 判"应用启动"；
+#   业务就绪 = Codex 已启动 → init_cmd 先 POST /internal/v1/runtime/init，再探 /readyz
+#4cf9a1c4-fa9d-49ed-beb6-1bff6f03a822:777e36b5-1670-4342-9bb2-824e9b1200bc  name=anzhu  live=http://127.0.0.1:8080/healthz  start_cmd="cd /data0/www/htdocs/code && export ANZHU_AGENT_PLATFORM_BASE_URL='http://test-i.agent.platform.homeowner.ttb.test.ke.com' ANZHU_USER_ID='2000000090132301' ENVTYPE='dev' LOG_CONSOLE_ENABLED='false' PERSON_AGENT_ROOT='/data/person-agent' PERSON_AGENT_USER_ID='2000000090132301' PYTHONUNBUFFERED='1'; exec python3.12 -u -m uvicorn app.main:app --host 0.0.0.0 --port 8080"  health=http://127.0.0.1:8080/readyz  init_cmd="curl -s -o /dev/null -m 120 -X POST -H 'Content-Type: application/json' -d '{\"env\":{}}' -w '%{http_code}' http://127.0.0.1:8080/internal/v1/runtime/init"
+# 旧 anzhu 模板 060526aa（自带启动命令）带 SFS Turbo 挂载的写法（2026-11-28 单台实跑通过）：
+#060526aa-dfee-424c-ab65-b8bd94737334  name=anzhu  mount=/data/person-agent  health=http://127.0.0.1:8080/readyz  init_cmd="curl -s -o /dev/null -m 120 -X POST -H 'Content-Type: application/json' -d '{\"env\":{}}' -w '%{http_code}' http://127.0.0.1:8080/internal/v1/runtime/init"  sfs_id=@/root/agentsphere/turbo-id.txt  sfs_path=/anzhu
