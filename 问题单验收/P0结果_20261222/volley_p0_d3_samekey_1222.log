@@ -1,0 +1,122 @@
+﻿════════════════════════════════════════════════════════════════
+ 生命周期管理操作计时  来源: 快照引用 x1（循环复用至 50 台）
+ create metadata: {"issues-single-1221": "p0-d3-1222093224"}
+ 2026-12-22 09:32:25  操作台数 50  TTL 台数 3  模式 volley  TTL=关
+════════════════════════════════════════════════════════════════
+[09:32:25] === 50 个 sandbox 并发生命周期操作 ===
+计划拉起 50 个沙箱，SLA 2s
+── create：50 台并发 ──
+
+成功 1/50（成功率 2.0%），总墙钟（发令->全部返回）1.020s
+端到端（最早发出 -> 最晚返回）: 1.018s，吞吐 0.98 个/s
+create 下发时间: 09:32:25.689  create 结束时间: 09:32:26.707
+创建失败 [50f792a8-08ae-404f-b287-]: 409: failed to persist derived agent storage: agentStorage 00e453da-cf04-4285-991f-449119a8ae5b already exists
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: failed to persist derived agent storage: agentStorage 1b7d0781-4e3d-4026-899b-aae895373022 already exists
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+创建失败 [50f792a8-08ae-404f-b287-]: 409: agentStorage 10datastorge-meituan-p0-d3-1222093224 status creating does not allow reuse, only an available derived storage can be reused
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] 拉起延迟: 1.018s
+
+==================== 时延统计（n=1，仅成功样本） ====================
+  min     1.018s
+  p50     1.018s
+  p75     1.018s
+  p90     1.018s
+  p95     1.018s
+  p99     1.018s
+  p99.9   1.018s
+  max     1.018s
+  mean    1.018s   stddev 0.000s
+  达标率(<=2s): 1/1 (100.0%)
+── create返回→真正可用(echo)：1 台并发 ──
+create_verify 下发时间: 09:32:26.701  create_verify 结束时间: 09:32:28.838
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] create_verify 耗时: 2.141s
+   create_verify: n=1 min=2.14s p50=2.14s max=2.14s
+── pause：1 台并发 ──
+pause 下发时间: 09:32:28.838  pause 结束时间: 09:32:29.368
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] pause 耗时: 0.520s
+   pause: n=1 min=0.52s p50=0.52s max=0.52s
+── 状态核实 paused：1 台并发 ──
+verify_paused 下发时间: 09:32:29.368  verify_paused 结束时间: 09:32:29.469
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] verify_paused 耗时: 0.106s
+   verify_paused: n=1 min=0.11s p50=0.11s max=0.11s
+── resume(connect)：1 台并发 ──
+resume 下发时间: 09:32:29.469  resume 结束时间: 09:32:30.790
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] resume 耗时: 1.315s
+   resume: n=1 min=1.31s p50=1.31s max=1.31s
+── resume 后命令核实：1 台并发 ──
+resume_verify 下发时间: 09:32:30.790  resume_verify 结束时间: 09:32:31.367
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] resume_verify 耗时: 0.579s
+   resume_verify: n=1 min=0.58s p50=0.58s max=0.58s
+── restart：1 台并发 ──
+── restart 后命令核实：1 台并发 ──
+── update_timeout(TTL+60s)：1 台并发 ──
+update_timeout 下发时间: 09:32:31.367  update_timeout 结束时间: 09:32:31.483
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] update_timeout 耗时: 0.115s
+   update_timeout: n=1 min=0.12s p50=0.12s max=0.12s
+── kill：1 台并发 ──
+kill 下发时间: 09:32:31.483  kill 结束时间: 09:32:31.603
+sandbox e293360b-77df-43a7-8a5e-136f45848a14 [50f792a8-08ae-404f-b287-] kill 耗时: 0.117s
+   kill: n=1 min=0.12s p50=0.12s max=0.12s
+
+管理操作耗时统计（并发口径：50 个 sandbox 同一瞬间执行同一操作，队列深度=50）────────
+
+操作                n     min     p50     p90     p95     max    mean  失败/其他
+create            1    1.02    1.02    1.02    1.02    1.02    1.02  fail(SandboxException) x49
+create_verify     1    2.14    2.14    2.14    2.14    2.14    2.14  -
+pause             1    0.52    0.52    0.52    0.52    0.52    0.52  -
+verify_paused     1    0.11    0.11    0.11    0.11    0.11    0.11  -
+resume            1    1.31    1.31    1.31    1.31    1.31    1.31  -
+resume_verify     1    0.58    0.58    0.58    0.58    0.58    0.58  -
+restart           0       -       -       -       -       -       -  unsupported x1
+update_timeout    1    0.12    0.12    0.12    0.12    0.12    0.12  -
+kill              1    0.12    0.12    0.12    0.12    0.12    0.12  -
+
+ 总墙钟 6s
+ 报告 -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261222_093225_volley.txt
+ CSV  -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261222_093225_volley.csv
+ XLSX -> C:\Users\Administrator\Desktop\生命周期场景对比.xlsx  (逐台 155 行)

@@ -1,0 +1,21 @@
+﻿
+>>> CreateTemplate: POST /v3/templates
+    body: {"name": "issues-accept-1221", "description": "单快照和多快照批创问题单验收", "gatewayID": "839fab2a-1909-4527-92df-53bb6fbf2404", "cpuCount": 2, "memoryMB": 4096, "labels": {"purpose": "issues-acceptance"}}
+<<< HTTP 202: {"templateID": "bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9", "buildID": "0e9128b8-a9ff-4d01-b1cd-93a51bd54041", "public": false, "names": ["issues-accept-1221"], "tags": [], "labels": {"purpose": "issues-acceptance"}, "aliases": [], "gatewayID": "839fab2a-1909-4527-92df-53bb6fbf2404", "arch": "x86_64", "description": "单快照和多快照批创问题单验收"}
+
+== templateID=bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9  buildID=0e9128b8-a9ff-4d01-b1cd-93a51bd54041
+
+>>> StartTemplateBuild: POST /v2/templates/bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9/builds/0e9128b8-a9ff-4d01-b1cd-93a51bd54041
+    body: {"fromImage": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.astropy_1776_pyvo-613:latest", "networkConfiguration": {"networkMode": "private", "targetProjectId": "30665b96249948a093c482fccac01fd8", "targetVpcId": "f3378f57-83d8-4234-b22d-4ade0019ac9e", "targetSubnetId": "671f3a6f-06c8-445a-830c-05bf632c87a1", "targetSecurityGroupIds": ["24a821a4-6729-4096-a504-aeba43435e23"]}, "invoke": {"protocol": "HTTP", "port": 49983}, "agencies": {"runtimeAgency": "DefaultAgentArtsRuntimeAgency"}, "livenessProbe": {"probeHandler": {"httpGet": {"path": "/health", "protocol": "HTTP", "port": 49983}}, "probeConfig": {"enabled": true}}, "storageConfig": {}}
+<<< HTTP 202: {}
+
+>>> polling build status ...
+[   0.4s] HTTP 200 status=building reason={"message": ""}
+[ 108.0s] HTTP 200 status=ready reason={"message": ""}
+
+=== FINAL ===
+templateID=bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9
+buildID=0e9128b8-a9ff-4d01-b1cd-93a51bd54041
+status=ready
+reason: {"message": ""}
+logRows: [{"timestamp": "2026-12-21T11:21:22.291879Z", "message": "[sandbox-init][T+0ms] exec-child: placeholder app (no exec) — waiting for stop signal", "level": "info"}, {"timestamp": "2026-12-21T11:21:22.291937Z", "message": "import: pulling + flattening swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.astropy_1776_pyvo-613:latest", "level": "info"}, {"timestamp": "2026-12-21T11:21:22.46356Z", "message": "resolved: swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.astropy_1776_pyvo-613@sha256:479db070368bcbbd63da0be7fd2473a01e516798600f2bd4ca2f0f9e83b56089", "level": "info"}, {"timestamp": "2026-12-21T11:21:22.6521Z", "message": "flatten: apply-layers 1/6", "level": "info"}, {"timestamp": "2026-12-21T11:21:23.962886Z", "message": "flatten: apply-layers 2/6", "level": "info"}, {"timestamp": "2026-12-21T11:21:26.302527Z", "message": "flatten: apply-layers 3/6", "level": "info"}, {"timestamp": "2026-12-21T11:21:30.750483Z", "message": "flatten: apply-layers 4/6", "level": "info"}, {"timestamp": "2026-12-21T11:21:43.612989Z", "message": "flatten: apply-layers 5/6", "level": "info"}, {"timestamp": "2026-12-21T11:21:55.723169Z", "message": "flatten: apply-layers 6/6", "level": "info"}, {"timestamp": "2026-12-21T11:22:06.839022Z", "message": "flatten: build-erofs", "level": "info"}, {"timestamp": "2026-12-21T11:22:23.536937Z", "message": "import: image artifact ready", "level": "info"}, {"timestamp": "2026-12-21T11:22:24.268653Z", "message": "publishing final image to the Manifest store", "level": "info"}]

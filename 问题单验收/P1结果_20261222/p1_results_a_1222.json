@@ -1,0 +1,387 @@
+{
+  "tag": "1222094254",
+  "A4": [
+    {
+      "case": "no_metadata_param",
+      "value_len": null,
+      "ok": false,
+      "error": "SandboxException: 400: metadata does not contain the key required by reuseKey: issues-single-1221"
+    },
+    {
+      "case": "empty_dict",
+      "value_len": null,
+      "ok": false,
+      "error": "SandboxException: 400: metadata does not contain the key required by reuseKey: issues-single-1221"
+    },
+    {
+      "case": "missing_key",
+      "value_len": 1,
+      "ok": false,
+      "error": "SandboxException: 400: metadata does not contain the key required by reuseKey: issues-single-1221"
+    },
+    {
+      "case": "single_char",
+      "value_len": 1,
+      "ok": true,
+      "sc": {
+        "agentStorageMounts": [
+          {
+            "agentStorageID": "cc2eecf0-4720-40c1-a9c3-8b7aa5fe2ea2",
+            "name": "10datastorge-meituan-1",
+            "size": 10,
+            "mountDir": "/mnt",
+            "readOnly": false
+          }
+        ]
+      },
+      "disk": "vdc 10G"
+    },
+    {
+      "case": "trailing_hyphen",
+      "value_len": 4,
+      "ok": false,
+      "error": "SandboxException: 400: derived agent storage name is invalid: must match volume name rules \"^[a-z0-9][a-z0-9-]*[a-z0-9]$|^[a-z0-9]$\""
+    },
+    {
+      "case": "leading_hyphen",
+      "value_len": 4,
+      "ok": true,
+      "sc": {
+        "agentStorageMounts": [
+          {
+            "agentStorageID": "c1420600-b525-4758-a1f9-bb7e4f931c6f",
+            "name": "10datastorge-meituan--abc",
+            "size": 10,
+            "mountDir": "/mnt",
+            "readOnly": false
+          }
+        ]
+      },
+      "disk": "vdc 10G"
+    },
+    {
+      "case": "underscore",
+      "value_len": 3,
+      "ok": false,
+      "error": "SandboxException: 400: derived agent storage name is invalid: must match volume name rules \"^[a-z0-9][a-z0-9-]*[a-z0-9]$|^[a-z0-9]$\""
+    },
+    {
+      "case": "len128",
+      "value_len": 128,
+      "ok": false,
+      "error": "SandboxException: 400: derived agent storage name is invalid: derived volume name must be no more than 128 characters, got 149"
+    },
+    {
+      "case": "len4096",
+      "value_len": 4096,
+      "ok": false,
+      "error": "SandboxException: 400: derived agent storage name is invalid: derived volume name must be no more than 128 characters, got 4117"
+    },
+    {
+      "case": "multi_keys",
+      "value_len": 16,
+      "ok": true,
+      "sc": {
+        "agentStorageMounts": [
+          {
+            "agentStorageID": "4e3bf60b-7f1c-46c7-9c03-a9172b185160",
+            "name": "10datastorge-meituan-p0-a4-1222094254",
+            "size": 10,
+            "mountDir": "/mnt",
+            "readOnly": false
+          }
+        ]
+      },
+      "disk": "vdc 10G"
+    }
+  ],
+  "A3": {
+    "key": "p0-a3-1222094254",
+    "mount_owner": {
+      "exit": 0,
+      "out": "root root 755\n/mnt   sandbox-disk autofs rw,nosuid,nodev,relatime,fd=13,pgrp=0,timeout=0,minproto=5,maxproto=5,direct",
+      "err": ""
+    },
+    "nobody_ls": {
+      "exit": 0,
+      "out": "drwxr-xr-x 2 root root 0 Dec 21 12:10 /mnt\nsh: 1: cannot create /mnt/nobody.txt: Permission denied\nEXIT=2",
+      "err": ""
+    },
+    "nobody_run": {
+      "exit": 0,
+      "out": "uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup)\nhi",
+      "err": ""
+    },
+    "root_write": {
+      "exit": 0,
+      "out": "root-ok",
+      "err": ""
+    }
+  },
+  "B3_E2": {
+    "k1": "p0-b3a-1222094254",
+    "k2": "p0-b3b-1222094254",
+    "a_sc": {
+      "agentStorageID": "a15eba3d-807d-41a3-b0e9-e3cff29a880c",
+      "name": "10datastorge-meituan-p0-b3a-1222094254",
+      "size": 10,
+      "mountDir": "/mnt",
+      "readOnly": false
+    },
+    "b_sc": {
+      "agentStorageID": "a18d1cc0-dec7-4598-a429-67b979ad0d76",
+      "name": "10datastorge-meituan-p0-b3b-1222094254",
+      "size": 10,
+      "mountDir": "/mnt",
+      "readOnly": false
+    },
+    "a_reads_b": "a-secret-1222094254",
+    "b_reads_a": "b-secret-1222094254",
+    "a_ls": "secret.txt",
+    "b_ls": "secret.txt"
+  },
+  "B6": {
+    "value": "p0-b6-1222094254",
+    "first_sc": {
+      "agentStorageID": "1b1a1547-3307-4f48-ad14-6fb2e7633c78",
+      "name": "10datastorge-meituan-p0-b6-1222094254",
+      "size": 10,
+      "mountDir": "/mnt",
+      "readOnly": false
+    },
+    "write": {
+      "exit": 0,
+      "out": "a5ec3c766e34804f477e5d38d25fd7e7dfd2bb73b022d97f9d8821b33469e61b  /mnt/cross.txt",
+      "err": ""
+    },
+    "second_ok": true,
+    "second_sc": {
+      "agentStorageID": "1b1a1547-3307-4f48-ad14-6fb2e7633c78",
+      "name": "10datastorge-meituan-p0-b6-1222094254",
+      "size": 10,
+      "mountDir": "/mnt",
+      "readOnly": false
+    },
+    "second_read": {
+      "exit": 0,
+      "out": "cross-template-1222094254",
+      "err": ""
+    },
+    "same_storage_id": true
+  },
+  "B8": {
+    "ok": false,
+    "error": "SandboxException: 409: agentStorage 10datastorge-meituan-volley-30 status error does not allow reuse, only an available derived storage can be reused"
+  },
+  "B9": {
+    "key": "p0-b9-1222094254",
+    "write": {
+      "exit": 0,
+      "out": "8c648d3b22545cd9355b2f512ca945c5d5503db6231a7b4ae67bf9ff135ffc38  /mnt/big.bin\n104857600",
+      "err": ""
+    },
+    "before_sha": "8c648d3b22545cd9355b2f512ca945c5d5503db6231a7b4ae67bf9ff135ffc38  /mnt/big.bin\n104857600",
+    "recreate_wait_s": 5.5,
+    "errs": 5,
+    "after": {
+      "exit": 0,
+      "out": "8c648d3b22545cd9355b2f512ca945c5d5503db6231a7b4ae67bf9ff135ffc38  /mnt/big.bin\n104857600",
+      "err": ""
+    },
+    "same_id": "9dcc7884-2f46-41fb-bec9-a7bbd820ebe1"
+  },
+  "C4": {
+    "key": "p0-c4-1222094254",
+    "state_after_pause": "paused",
+    "second_create": "REJECTED SandboxException: 409: agentStorage 10datastorge-meituan-p0-c4-1222094254 status inbound does not allow reuse, only an available derived storage can be reused",
+    "a_still_read": {
+      "exit": 0,
+      "out": "paused-data",
+      "err": ""
+    }
+  },
+  "C7": {
+    "key": "p0-c7-1222094254",
+    "rounds": [
+      {
+        "i": 0,
+        "pause_s": 0.513,
+        "connect_s": 0.879,
+        "lines": "1",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 1,
+        "pause_s": 0.545,
+        "connect_s": 1.348,
+        "lines": "2",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 2,
+        "pause_s": 0.764,
+        "connect_s": 1.506,
+        "lines": "3",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 3,
+        "pause_s": 0.768,
+        "connect_s": 0.865,
+        "lines": "4",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 4,
+        "pause_s": 0.736,
+        "connect_s": 1.73,
+        "lines": "5",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 5,
+        "pause_s": 0.853,
+        "connect_s": 1.442,
+        "lines": "6",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 6,
+        "pause_s": 0.781,
+        "connect_s": 1.592,
+        "lines": "7",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 7,
+        "pause_s": 0.779,
+        "connect_s": 1.572,
+        "lines": "8",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 8,
+        "pause_s": 0.77,
+        "connect_s": 1.597,
+        "lines": "9",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 9,
+        "pause_s": 0.825,
+        "connect_s": 1.09,
+        "lines": "10",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 10,
+        "pause_s": 24.006,
+        "connect_s": 1.463,
+        "lines": "11",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 11,
+        "pause_s": 0.805,
+        "connect_s": 0.978,
+        "lines": "12",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 12,
+        "pause_s": 0.816,
+        "connect_s": 1.548,
+        "lines": "13",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 13,
+        "pause_s": 0.932,
+        "connect_s": 1.49,
+        "lines": "14",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 14,
+        "pause_s": 0.897,
+        "connect_s": 1.054,
+        "lines": "15",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 15,
+        "pause_s": 0.957,
+        "connect_s": 1.614,
+        "lines": "16",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 16,
+        "pause_s": 0.941,
+        "connect_s": 1.18,
+        "lines": "17",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 17,
+        "pause_s": 0.932,
+        "connect_s": 1.719,
+        "lines": "18",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 18,
+        "pause_s": 1.08,
+        "connect_s": 1.561,
+        "lines": "19",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      },
+      {
+        "i": 19,
+        "pause_s": 0.959,
+        "connect_s": 1.696,
+        "lines": "20",
+        "disk": "vdc 10G /mnt",
+        "same_id": true
+      }
+    ],
+    "first_id": "e65e0241-5c39-482a-be2f-37c6f2ba47ca",
+    "summary": {
+      "ok_rounds": 20,
+      "lines_final": "20",
+      "same_id_all": true
+    }
+  },
+  "E1": {
+    "key": "p0-e1-1222094254",
+    "sys_before": "overlay          30G  9.1M   28G   1% /",
+    "evs_before": "/dev/vdc        9.7G  4.0K  9.7G   1% /mnt",
+    "fallocate": {
+      "exit": 0,
+      "out": "fallocate: fallocate failed: No space left on device\nEXIT=1",
+      "err": ""
+    },
+    "evs_after": "/dev/vdc        9.7G  9.7G     0 100% /mnt",
+    "sys_after": "overlay          30G  9.1M   28G   1% /",
+    "ls_mnt": "total 10140956\ndrwxr-xr-x 2 root root        4096 Dec 22 01:45 .\ndrwxr-xr-x 1 root root        4096 Dec 21 12:10 ..\n-rw-r--r-- 1 root root 10384322560 Dec 22 01:45 huge"
+  }
+}

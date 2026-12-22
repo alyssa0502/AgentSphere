@@ -1,0 +1,345 @@
+[
+  {
+    "buildID": "27a79820-3192-4f93-b29e-ba8dbb7fa2a0",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.kpetremann_1776_mqtt-exporter-37:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 27a79820-3192-4f93-b29e-ba8dbb7fa2a0 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "215252bf-120b-409b-b8b5-0dfcedabcfcc",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.python-cmd2_1776_cmd2-987:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 215252bf-120b-409b-b8b5-0dfcedabcfcc is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "7f5cdfee-b694-464d-8be7-809f5bf5bc8a",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.numpy_1776_numpydoc-143:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 7f5cdfee-b694-464d-8be7-809f5bf5bc8a is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "f0755330-9d53-48fe-a549-15f7a007430a",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/namanjain12/moto_final:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID f0755330-9d53-48fe-a549-15f7a007430a is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "ffd49c28-80fb-4644-addb-b69a8e74eff8",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.qiboteam_1776_qibo-1371:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID ffd49c28-80fb-4644-addb-b69a8e74eff8 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "57302872-ec95-4dc8-b648-14e632799cdd",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.hynek_1776_structlog-478:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 57302872-ec95-4dc8-b648-14e632799cdd is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "04c6fd04-91d8-41cc-b00f-8ddcf1b9ea17",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.iterative_1776_dvc-3725:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 04c6fd04-91d8-41cc-b00f-8ddcf1b9ea17 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "729ed364-e9cd-4eae-979a-39f3f73880c6",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.aws_1776_sagemaker-python-sdk-4165:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 729ed364-e9cd-4eae-979a-39f3f73880c6 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "ee4c3c93-ae6f-4b14-96fd-f87c4e2d024a",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.researchobject_1776_ro-crate-py-95:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID ee4c3c93-ae6f-4b14-96fd-f87c4e2d024a is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "35559703-48de-47dc-9525-f78a377ba2aa",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.frictionlessdata_1776_frictionless-py-442:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 35559703-48de-47dc-9525-f78a377ba2aa is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "e2a2e6f7-b67c-481e-9b38-2514e4dacced",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.elastic_1776_apm-agent-python-1619:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID e2a2e6f7-b67c-481e-9b38-2514e4dacced is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "83255f72-417c-4652-82c1-c2ebeaabbdf4",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/jyangballin/swesmith.x86_64.kurtmckee_1776_feedparser.cad965a3:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 83255f72-417c-4652-82c1-c2ebeaabbdf4 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "13da13c9-2687-4639-801b-04cd30c1ce7f",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.mkorpela_1776_overrides-42:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 13da13c9-2687-4639-801b-04cd30c1ce7f is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "64b5d409-bf8f-4e50-bf7b-02359e3908cd",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.genericmappingtools_1776_pygmt-1530:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 64b5d409-bf8f-4e50-bf7b-02359e3908cd is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "673270ca-3182-4049-83d4-6f52b2bec381",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.astanin_1776_python-tabulate-79:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 673270ca-3182-4049-83d4-6f52b2bec381 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "1b223dff-c258-4e26-abb0-cb04dec74ed6",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.pyvista_1776_pyvista-5181:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 1b223dff-c258-4e26-abb0-cb04dec74ed6 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "93e9de8b-a5a4-4d99-9acb-dab20b2be07e",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.missionpinball_1776_mpf-1104:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 93e9de8b-a5a4-4d99-9acb-dab20b2be07e is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "dcdf6f10-e846-4826-ae36-64020098ca6b",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.arviz-devs_1776_arviz-2011:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID dcdf6f10-e846-4826-ae36-64020098ca6b is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "10fc41da-471d-485f-ab8a-7d0b7c007c1e",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.batfish_1776_pybatfish-190:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 10fc41da-471d-485f-ab8a-7d0b7c007c1e is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "2d98e2b9-8623-45a9-ba20-9718cd88d6ad",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.tobymao_1776_sqlglot-2191:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 2d98e2b9-8623-45a9-ba20-9718cd88d6ad is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "8dcc1915-b574-435c-b759-5ab6fc4ec23c",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.florimondmanca_1776_asgi-lifespan-18:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 8dcc1915-b574-435c-b759-5ab6fc4ec23c is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "bc23d5ca-ee01-40e3-8378-efa231d15898",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.fsspec_1776_filesystem_spec-996:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID bc23d5ca-ee01-40e3-8378-efa231d15898 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "841d459f-6d39-4920-b49d-7bd08f055b76",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.astropy_1776_astroquery-2654:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 841d459f-6d39-4920-b49d-7bd08f055b76 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "43c71294-b37b-46cc-95fa-dcbdfbc4acc5",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.desihub_1776_desitransfer-5:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 43c71294-b37b-46cc-95fa-dcbdfbc4acc5 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "2f35f825-d73f-4d76-8894-cc0df84a196d",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.spdx_1776_tools-python-520:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 2f35f825-d73f-4d76-8894-cc0df84a196d is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "504996f6-1b9d-4750-8eed-706bd8f8d66b",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.tensorly_1776_tensorly-517:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 504996f6-1b9d-4750-8eed-706bd8f8d66b is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "86ad59fe-68ff-4ab8-b97f-43afed7a670b",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.pdm-project_1776_pdm-3393:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 86ad59fe-68ff-4ab8-b97f-43afed7a670b is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "ab099aab-b20e-4b34-9005-9addefec597a",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.bridgecrewio_1776_checkov-1457:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID ab099aab-b20e-4b34-9005-9addefec597a is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "f98c9998-d813-471d-8d94-9b94ef843f41",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.pennylaneai_1776_pennylane-5582:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID f98c9998-d813-471d-8d94-9b94ef843f41 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "971108a7-c319-4e41-816a-dbe9514cc7be",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/namanjain12/coveragepy_final:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 971108a7-c319-4e41-816a-dbe9514cc7be is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "5da7cc29-712f-494c-a1a4-b9d072fdf330",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.postlund_1776_pyatv-1004:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 5da7cc29-712f-494c-a1a4-b9d072fdf330 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "6d760d00-96bb-40a1-b987-f5917ce8490e",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.point72_1776_ccflow-24:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 6d760d00-96bb-40a1-b987-f5917ce8490e is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "4c9bc834-3d35-4e26-8802-4d8ae9228401",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.tefra_1776_xsdata-788:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 4c9bc834-3d35-4e26-8802-4d8ae9228401 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "503febd7-2765-4cb5-9bb8-5cc7d8ab7461",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/namanjain12/orange3_final:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 503febd7-2765-4cb5-9bb8-5cc7d8ab7461 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "ead3f1d3-a4af-4635-ae05-1eb3c515a372",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.pyfilesystem_1776_pyfilesystem2-396:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID ead3f1d3-a4af-4635-ae05-1eb3c515a372 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "bbd39b96-18d1-4098-a40b-e57163a3838d",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.treasure-data_1776_td-client-python-44:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID bbd39b96-18d1-4098-a40b-e57163a3838d is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "428eda55-981b-48bc-a266-847842d90719",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.dpkp_1776_kafka-python-1029:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 428eda55-981b-48bc-a266-847842d90719 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "67dbc035-cc4b-48d7-ae0c-6b0a26c81378",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.xknx_1776_xknx-1227:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 67dbc035-cc4b-48d7-ae0c-6b0a26c81378 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "db2a9672-4106-4661-92c3-5afff59f0b02",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.psf_1776_black-3745:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID db2a9672-4106-4661-92c3-5afff59f0b02 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "b3d95a7b-7f72-44ec-baa0-80f2b49c4a45",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/namanjain12/pillow_final:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID b3d95a7b-7f72-44ec-baa0-80f2b49c4a45 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "4c0f3f3c-000b-477f-bb42-36f98140a78a",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.valvepython_1776_steam-359:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 4c0f3f3c-000b-477f-bb42-36f98140a78a is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "530328b1-373d-4733-b6e1-5092871b7d58",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.omni-us_1776_jsonargparse-527:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 530328b1-373d-4733-b6e1-5092871b7d58 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "230fd034-47d6-45c9-ba85-7aa41685d2b6",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/namanjain12/aiohttp_final:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 230fd034-47d6-45c9-ba85-7aa41685d2b6 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "b9e8deec-d003-4d3b-9775-95062946baed",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.zpieslak_1776_mobilus-client-30:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID b9e8deec-d003-4d3b-9775-95062946baed is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "61b02206-ba61-4b5e-90bc-cd3d30ee5e4e",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.vertexproject_1776_synapse-370:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 61b02206-ba61-4b5e-90bc-cd3d30ee5e4e is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "93b24a2d-0c9d-412d-a0d5-12ba1f803e70",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.dr-prodigy_1776_python-holidays-1325:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 93b24a2d-0c9d-412d-a0d5-12ba1f803e70 is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "3cd49630-186e-4d48-b145-f7cbd341df2f",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.hetznercloud_1776_hcloud-python-135:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 3cd49630-186e-4d48-b145-f7cbd341df2f is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "2b5e2b58-4b74-4cf1-989b-6966a5d1297a",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.elastic_1776_rally-524:latest",
+    "status": "start_failed",
+    "start_http": 400,
+    "error": "{'code': 400, 'message': 'buildID 2b5e2b58-4b74-4cf1-989b-6966a5d1297a is not the latest issued build ID of template bb04c4bd-bd2b-4ca5-9c9e-d025fd06e5f9', 'error_code': 'AgentSphere.0203'}"
+  },
+  {
+    "buildID": "f17d2064-a17d-4d54-8383-9cadb1a63d1e",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/namanjain12/tornado_final:latest",
+    "status": "error",
+    "start_http": 202,
+    "error": null
+  }
+]

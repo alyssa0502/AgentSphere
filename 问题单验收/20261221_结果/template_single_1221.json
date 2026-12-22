@@ -1,0 +1,8 @@
+{
+  "templateID": "50f792a8-08ae-404f-b287-1b3b126c258d",
+  "buildID": "ef1f11b8-4e25-4c3d-9bc7-fd403aa1f58a",
+  "name": "issues-single-1221",
+  "description": "单快照问题单验收",
+  "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.hynek_1776_structlog-478:latest",
+  "status": "ready"
+}

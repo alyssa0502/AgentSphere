@@ -1,0 +1,30 @@
+════════════════════════════════════════════════════════════════
+ 生命周期管理操作计时  来源: 模板 50f792a8-08ae-404f-b287-1b3b126c258d
+ 2026-12-21 19:44:24  操作台数 1  TTL 台数 0  模式 serial  TTL=关
+════════════════════════════════════════════════════════════════
+[1] 08f3a080 ref=50f792a8-08ae-404f-b287-1b3b create=0.59s
+    create_verify=5.091s (create返回→可用; 全程累计 5.68s)
+    pause=0.62s
+    verify_paused=0.10s state=paused
+    resume(connect)=0.14s
+    resume_verify=0.960s
+    restart=UNSUPPORTED（平台未提供）
+    update_timeout=0.10s (TTL+60s)
+    kill=0.12s
+
+──────── 管理操作耗时统计 ────────
+
+操作                n     min     p50     p90     p95     max    mean  失败/其他
+create            1    0.59    0.59    0.59    0.59    0.59    0.59  -
+create_verify     1    5.09    5.09    5.09    5.09    5.09    5.09  -
+pause             1    0.62    0.62    0.62    0.62    0.62    0.62  -
+verify_paused     1    0.10    0.10    0.10    0.10    0.10    0.10  -
+resume            1    0.14    0.14    0.14    0.14    0.14    0.14  -
+resume_verify     1    0.96    0.96    0.96    0.96    0.96    0.96  -
+restart           0       -       -       -       -       -       -  unsupported x1
+update_timeout    1    0.10    0.10    0.10    0.10    0.10    0.10  -
+kill              1    0.12    0.12    0.12    0.12    0.12    0.12  -
+
+ 总墙钟 8s
+ 报告 -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261221_194424_serial.txt
+ CSV  -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261221_194424_serial.csv

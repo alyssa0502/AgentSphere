@@ -1,0 +1,464 @@
+﻿════════════════════════════════════════════════════════════════
+ 生命周期管理操作计时  来源: 快照引用 x50（循环复用至 50 台）
+ 2026-12-21 19:54:26  操作台数 50  TTL 台数 3  模式 volley  TTL=关
+════════════════════════════════════════════════════════════════
+[19:54:26] === 50 个 sandbox 并发生命周期操作 ===
+计划拉起 50 个沙箱，SLA 2s
+── create：50 台并发 ──
+
+成功 50/50（成功率 100.0%），总墙钟（发令->全部返回）0.619s
+端到端（最早发出 -> 最晚返回）: 0.619s，吞吐 80.77 个/s
+create 下发时间: 19:54:26.176  create 结束时间: 19:54:26.795
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.521s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.524s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.532s
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.534s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.534s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.535s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.535s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.537s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.537s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.538s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.538s
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.538s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.539s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.540s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.540s
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.541s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.542s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.543s
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.543s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.544s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.544s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.545s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.545s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.546s
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.546s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.547s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.548s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.550s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.550s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.551s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.552s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.552s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.553s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.553s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.554s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.556s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.557s
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.558s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.560s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.560s
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.561s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.561s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.562s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.563s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.563s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.564s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.566s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.567s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.569s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.617s
+
+==================== 时延统计（n=50，仅成功样本） ====================
+  min     0.521s
+  p50     0.546s
+  p75     0.558s
+  p90     0.563s
+  p95     0.566s
+  p99     0.593s
+  p99.9   0.615s
+  max     0.617s
+  mean    0.549s   stddev 0.015s
+  达标率(<=2s): 50/50 (100.0%)
+── create返回→真正可用(echo)：50 台并发 ──
+create_verify 下发时间: 19:54:26.802  create_verify 结束时间: 19:54:29.689
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.250s
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.256s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.258s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.259s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.266s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.274s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.275s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.280s
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.281s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.284s
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.285s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.292s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.299s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.304s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.323s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.329s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.334s
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.337s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.375s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.437s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.469s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.470s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.483s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.491s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.493s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.502s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.513s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.513s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.531s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.541s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.611s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.614s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.633s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.661s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.707s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.723s
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.726s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.756s
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 1.947s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.319s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.443s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.446s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.447s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.456s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.464s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.478s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.645s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.683s
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.952s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 2.966s
+   create_verify: n=50 min=1.25s p50=1.50s max=2.97s
+── pause：50 台并发 ──
+pause 下发时间: 19:54:29.700  pause 结束时间: 19:54:30.681
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.489s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.492s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.510s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.515s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.527s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.531s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.535s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.536s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.536s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.538s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.538s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.540s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.543s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.546s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.546s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.549s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.551s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.560s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.619s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.631s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.659s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.681s
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.748s
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.750s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.758s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.766s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.772s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.775s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.776s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.776s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.780s
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.783s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.786s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.788s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.790s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.793s
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.794s
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.797s
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.800s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.804s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.815s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.818s
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.820s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.842s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.851s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.871s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.873s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.881s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.923s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.969s
+   pause: n=50 min=0.49s p50=0.76s max=0.97s
+── 状态核实 paused：50 台并发 ──
+verify_paused 下发时间: 19:54:30.700  verify_paused 结束时间: 19:54:31.032
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.092s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.099s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.120s
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.121s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.121s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.122s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.123s
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.123s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.124s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.124s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.124s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.124s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.125s
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.125s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.125s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.125s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.126s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.126s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.128s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.128s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.178s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.186s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.203s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.206s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.206s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.208s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.210s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.210s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.211s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.211s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.212s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.212s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.212s
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.213s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.213s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.213s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.213s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.215s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.216s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.218s
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.265s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.270s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.277s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.289s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.292s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.293s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.299s
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.306s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.307s
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.315s
+   verify_paused: n=50 min=0.09s p50=0.21s max=0.32s
+── resume(connect)：50 台并发 ──
+resume 下发时间: 19:54:31.041  resume 结束时间: 19:54:31.971
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.121s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.127s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.128s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.134s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.135s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.135s
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.136s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.144s
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.148s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.180s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.199s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.213s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.240s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.250s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.251s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.252s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.253s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.256s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.257s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.274s
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.276s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.305s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.326s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.328s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.332s
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.332s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.364s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.369s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.378s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.379s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.380s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.380s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.383s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.384s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.385s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.396s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.397s
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.426s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.661s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.664s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.668s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.668s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.670s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.673s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.674s
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.763s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.857s
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.864s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.904s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] resume 耗时: 0.910s
+   resume: n=50 min=0.12s p50=0.33s max=0.91s
+── resume 后命令核实：50 台并发 ──
+resume_verify 下发时间: 19:54:31.983  resume_verify 结束时间: 19:54:34.132
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 0.779s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 0.839s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 0.858s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 0.885s
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 0.919s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.071s
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.097s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.139s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.215s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.313s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.458s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.467s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.475s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.501s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.519s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.525s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.529s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.529s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.544s
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.552s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.559s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.577s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.600s
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.614s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.654s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.683s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.697s
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.699s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.713s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.720s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.736s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.738s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.743s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.775s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.822s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.885s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.888s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.906s
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.953s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 1.964s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.007s
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.044s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.046s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.086s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.093s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.098s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.115s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.128s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.161s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] resume_verify 耗时: 2.213s
+   resume_verify: n=50 min=0.78s p50=1.67s max=2.21s
+── restart：50 台并发 ──
+── restart 后命令核实：50 台并发 ──
+── update_timeout(TTL+60s)：50 台并发 ──
+update_timeout 下发时间: 19:54:34.164  update_timeout 结束时间: 19:54:34.492
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.107s
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.108s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.108s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.109s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.109s
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.110s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.110s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.110s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.113s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.113s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.113s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.115s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.115s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.116s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.117s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.119s
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.120s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.120s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.123s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.124s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.201s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.203s
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.204s
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.205s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.205s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.208s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.208s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.210s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.210s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.211s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.213s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.214s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.223s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.223s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.223s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.225s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.227s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.229s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.230s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.230s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.268s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.270s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.274s
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.294s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.298s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.298s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.299s
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.302s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.302s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] update_timeout 耗时: 0.313s
+   update_timeout: n=50 min=0.11s p50=0.21s max=0.31s
+── kill：50 台并发 ──
+kill 下发时间: 19:54:34.492  kill 结束时间: 19:54:34.870
+sandbox 37b9e55d-c1d8-41df-bafe-61d661126d8d [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.109s
+sandbox ec402278-42ed-4e46-a946-8e01234100d6 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.110s
+sandbox d4398945-34e1-4e60-bd32-0309b78b0b10 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.110s
+sandbox b5113c8e-ee3f-483d-b54f-608cd8e45187 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.111s
+sandbox ce3cae72-2ad2-42b2-9b64-b7b961d0fbb7 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.111s
+sandbox bf396657-fccf-4293-94cb-4b52d98fa49b [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.112s
+sandbox a036f545-ee40-43ae-a903-28fe29bbba7b [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.112s
+sandbox 55d94cb6-309d-4c0c-b48a-5b46aa4b0bf5 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.113s
+sandbox cf68c3ed-0471-49bc-8f94-458defe08819 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.113s
+sandbox c5fc302e-4762-48bf-8b50-3abcc4faf9ae [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.114s
+sandbox 668b4c81-df7d-4ca0-8675-6fc99072e841 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.115s
+sandbox 418f61e5-4b7a-453e-9d5f-668562ff50ce [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.118s
+sandbox a2935970-e964-4d9e-9878-8d8557eb0203 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.124s
+sandbox 609ade0e-e368-4d08-821b-d2ccc09a6d07 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.124s
+sandbox 361de911-64c9-42e3-b36f-f961f5f9dafb [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.124s
+sandbox 76276b71-3f61-4eb3-9f92-50bc1f863eb4 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.125s
+sandbox c4eee606-4b33-4d7c-b750-01d73d69dac0 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.126s
+sandbox 24f5dbf9-e48d-43ab-8a1b-825e859e29b7 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.128s
+sandbox 83f6dc4c-e57f-4dbe-9363-6b30d6f9f4d4 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.130s
+sandbox 0bde67f4-7fc7-49c6-b41e-44f92a4fbb53 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.134s
+sandbox c82bfdc0-0111-4b3c-8688-10fd722bcdeb [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.213s
+sandbox 69ee6f19-c082-420e-8f0c-192155778ab4 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.215s
+sandbox 3340d858-40a4-47df-9e22-cb516246f522 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.217s
+sandbox 1cdc3f13-8ab5-4e6c-80c4-faf8d320c470 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.223s
+sandbox f2a5a5e7-0db5-45fe-95b4-b79c140ad8e9 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.225s
+sandbox 06ae6ec5-5d24-4294-9cf5-4732e8ef034e [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.227s
+sandbox 71bf9935-04d8-4d89-9ebb-e92e28a5b394 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.227s
+sandbox 61480ab7-8279-4a2e-96fd-83972ed3819f [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.228s
+sandbox 36d025fe-5e5c-46d1-b601-f172498d11d6 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.230s
+sandbox abcbea2d-3174-4706-a3ff-00334f8c07d4 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.230s
+sandbox 3dd0b22e-d233-448c-be9e-900b8914fb74 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.231s
+sandbox 615d9b86-3dbc-4ebd-b5dd-e76b8c7b6fff [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.232s
+sandbox 9a7ad56b-cede-4065-9501-c2412dde86df [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.234s
+sandbox c62f6615-f45a-4738-8131-e4055e51acc3 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.235s
+sandbox 7abe3fbf-75c5-41c4-9fc3-61bb5d71f715 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.236s
+sandbox 56171f2e-8ae3-40b0-9374-89d5fafc6301 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.236s
+sandbox 71fb26d2-8008-45a5-b409-a9696354cdf3 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.237s
+sandbox 42d04f7b-bbe3-4155-8d38-14af9356c04b [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.239s
+sandbox 73378973-7fd3-4427-9b8f-c1c53acfec2b [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.244s
+sandbox 4c3894c5-15c9-451c-a4e1-a08e0fbcbd91 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.247s
+sandbox 51c6fe29-28bf-42af-a646-945c7ee1fda4 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.277s
+sandbox 369809f2-fb06-4424-8616-7e3ae4cdee70 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.287s
+sandbox 42a23b97-7a35-4cea-8908-c88834e7b809 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.290s
+sandbox e38fa763-671c-44e9-b6e7-22d0aa0bd568 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.306s
+sandbox b59c2091-4749-4075-acbb-1df8ca95e4ce [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.307s
+sandbox f4765cb4-4c42-41f2-a76b-4d2809e58e2b [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.334s
+sandbox 0ad99df7-12c7-40cd-9794-e8d9539c875a [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.334s
+sandbox 2b670b06-f96b-4817-afd9-d8cf4aed58ac [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.337s
+sandbox 78f567c5-c157-4de9-a1cf-880b08a2dc63 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.349s
+sandbox 4affef42-6ecf-44e1-b5cf-3b840635f697 [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.350s
+   kill: n=50 min=0.11s p50=0.23s max=0.35s
+
+管理操作耗时统计（并发口径：50 个 sandbox 同一瞬间执行同一操作，队列深度=50）────────
+
+操作                n     min     p50     p90     p95     max    mean  失败/其他
+create           50    0.52    0.55    0.56    0.57    0.62    0.55  -
+create_verify    50    1.25    1.50    2.47    2.67    2.97    1.69  -
+pause            50    0.49    0.76    0.85    0.88    0.97    0.70  -
+verify_paused    50    0.09    0.21    0.29    0.30    0.32    0.19  -
+resume           50    0.12    0.33    0.68    0.86    0.91    0.39  -
+resume_verify    50    0.78    1.67    2.09    2.12    2.21    1.62  -
+restart           0       -       -       -       -       -       -  unsupported x50
+update_timeout   50    0.11    0.21    0.30    0.30    0.31    0.19  -
+kill             50    0.11    0.23    0.31    0.34    0.35    0.20  -
+
+ 总墙钟 9s
+ 报告 -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261221_195426_volley.txt
+ CSV  -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261221_195426_volley.csv
+ XLSX -> C:\Users\Administrator\Desktop\生命周期场景对比.xlsx  (逐台 203 行)

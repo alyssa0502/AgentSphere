@@ -1,0 +1,106 @@
+﻿════════════════════════════════════════════════════════════════
+ 生命周期管理操作计时  来源: 快照引用 x50（循环复用至 50 台）
+ create metadata: {"issues-accept-1221": "volley-{idx}"}
+ 2026-12-21 20:48:14  操作台数 50  TTL 台数 3  模式 volley  TTL=关
+════════════════════════════════════════════════════════════════
+[20:48:14] === 50 个 sandbox 并发生命周期操作 ===
+计划拉起 50 个沙箱，SLA 2s
+── create：50 台并发 ──
+
+成功 1/50（成功率 2.0%），总墙钟（发令->全部返回）0.983s
+端到端（最早发出 -> 最晚返回）: 0.981s，吞吐 1.02 个/s
+create 下发时间: 20:48:14.496  create 结束时间: 20:48:15.477
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-30 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-36 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-10 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-45 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-23 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-6 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-40 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-15 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-20 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-9 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-27 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-19 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-28 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-3 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-32 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-1 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-5 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-7 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-11 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-42 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-44 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-17 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-46 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-12 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-48 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-21 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-16 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-24 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-18 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-29 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-41 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-2 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-25 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-14 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-31 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-26 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-8 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-33 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-34 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-4 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-35 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-38 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-22 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-39 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-49 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-47 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-43 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-50 status error does not allow reuse, only an available derived storage can be reused
+创建失败 [bb04c4bd-bd2b-4ca5-9c9e-]: 409: agentStorage 10datastorge-meituan-volley-13 status error does not allow reuse, only an available derived storage can be reused
+sandbox 8445af98-d76e-48c7-99e6-3dc4ddff912c [bb04c4bd-bd2b-4ca5-9c9e-] 拉起延迟: 0.981s
+
+==================== 时延统计（n=1，仅成功样本） ====================
+  min     0.981s
+  p50     0.981s
+  p75     0.981s
+  p90     0.981s
+  p95     0.981s
+  p99     0.981s
+  p99.9   0.981s
+  max     0.981s
+  mean    0.981s   stddev 0.000s
+  达标率(<=2s): 1/1 (100.0%)
+── create返回→真正可用(echo)：1 台并发 ──
+create_verify 下发时间: 20:48:18.094  create_verify 结束时间: 20:48:20.462
+sandbox 8445af98-d76e-48c7-99e6-3dc4ddff912c [bb04c4bd-bd2b-4ca5-9c9e-] create_verify 耗时: 4.987s
+   create_verify: n=1 min=4.99s p50=4.99s max=4.99s
+── pause：1 台并发 ──
+pause 下发时间: 20:48:20.462  pause 结束时间: 20:48:21.050
+sandbox 8445af98-d76e-48c7-99e6-3dc4ddff912c [bb04c4bd-bd2b-4ca5-9c9e-] pause 耗时: 0.586s
+   pause: n=1 min=0.59s p50=0.59s max=0.59s
+── 状态核实 paused：1 台并发 ──
+verify_paused 下发时间: 20:48:21.050  verify_paused 结束时间: 20:48:21.164
+sandbox 8445af98-d76e-48c7-99e6-3dc4ddff912c [bb04c4bd-bd2b-4ca5-9c9e-] verify_paused 耗时: 0.116s
+   verify_paused: n=1 min=0.12s p50=0.12s max=0.12s
+── resume(connect)：1 台并发 ──
+── kill：1 台并发 ──
+kill 下发时间: 20:48:22.099  kill 结束时间: 20:48:22.209
+sandbox 8445af98-d76e-48c7-99e6-3dc4ddff912c [bb04c4bd-bd2b-4ca5-9c9e-] kill 耗时: 0.108s
+   kill: n=1 min=0.11s p50=0.11s max=0.11s
+
+管理操作耗时统计（并发口径：50 个 sandbox 同一瞬间执行同一操作，队列深度=50）────────
+
+操作                n     min     p50     p90     p95     max    mean  失败/其他
+create            1    0.98    0.98    0.98    0.98    0.98    0.98  fail(SandboxException) x49
+create_verify     1    4.99    4.99    4.99    4.99    4.99    4.99  -
+pause             1    0.59    0.59    0.59    0.59    0.59    0.59  -
+verify_paused     1    0.12    0.12    0.12    0.12    0.12    0.12  -
+resume            0       -       -       -       -       -       -  fail(SandboxException) x1
+kill              1    0.11    0.11    0.11    0.11    0.11    0.11  -
+
+ 总墙钟 8s
+ 报告 -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261221_204814_volley.txt
+ CSV  -> C:\Users\Administrator\.claude\skills\agentsphere-lifecycle-ops\lifecycle_ops_20261221_204814_volley.csv
+ XLSX -> C:\Users\Administrator\Desktop\生命周期场景对比.xlsx  (逐台 155 行)

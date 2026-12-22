@@ -1,0 +1,170 @@
+{
+  "tag": "1222094628",
+  "A2": {
+    "templateID": "11e6ef7a-ad44-40e1-b008-a7699c292aaf",
+    "attempts": [
+      {
+        "tag": "invalid_root",
+        "mountDir": "/root/x",
+        "start_http": 202,
+        "buildID": "7976998c-6fe2-4a75-98c5-bd7526c8baff",
+        "resp": "accepted"
+      },
+      {
+        "tag": "invalid_etc",
+        "mountDir": "/etc/x",
+        "start_http": 202,
+        "buildID": "63c2e97c-58e1-4032-b3cb-a8de92bc166a",
+        "resp": "accepted"
+      },
+      {
+        "tag": "dotdot",
+        "mountDir": "/mnt/../etc",
+        "start_http": 400,
+        "buildID": "a818b85c-4bcc-4de6-96b9-4abee994a94c",
+        "resp": {
+          "code": 400,
+          "message": "storageConfig.agentStorageMounts[0].mount_dir must be a clean path without '.', '..' or redundant '/', got \"/mnt/../etc\"",
+          "error_code": "AgentSphere.0201"
+        }
+      },
+      {
+        "tag": "relative",
+        "mountDir": "mnt",
+        "start_http": 400,
+        "buildID": "4e730c92-0c60-4708-a26b-4f6cdf520c5f",
+        "resp": {
+          "code": 400,
+          "message": "storageConfig.agentStorageMounts[0].mount_dir must be an absolute path starting with /, got \"mnt\"",
+          "error_code": "AgentSphere.0201"
+        }
+      },
+      {
+        "tag": "outside_allowed",
+        "mountDir": "/aio/x",
+        "start_http": 202,
+        "buildID": "c5a758e9-31fc-4226-b844-d1f832621953",
+        "resp": "accepted"
+      },
+      {
+        "tag": "empty",
+        "mountDir": "",
+        "start_http": 202,
+        "buildID": "72ad7829-b1a7-4302-81d3-70280fce4716",
+        "resp": "accepted"
+      },
+      {
+        "tag": "tmp_legal",
+        "mountDir": "/tmp/p1dir",
+        "start_http": 202,
+        "buildID": "3844d30d-b4b6-40ac-855d-02c9a726da6a",
+        "resp": "accepted"
+      },
+      {
+        "tag": "data_legal",
+        "mountDir": "/data",
+        "start_http": 202,
+        "buildID": "59ca9ff8-fa71-459e-a680-81402fa3c0aa",
+        "resp": "accepted"
+      },
+      {
+        "tag": "invalid_root",
+        "mountDir": "/root/x",
+        "build_status": "ready",
+        "wait_s": 108.0,
+        "err": "SandboxException: 400: derived agent storage name is invalid: must match volume name rules \"^[a-z0-9][a-z0-9-]*[a-z0-9]$|^[a-z0-9]$\""
+      },
+      {
+        "tag": "invalid_etc",
+        "mountDir": "/etc/x",
+        "build_status": "ready",
+        "wait_s": 0.4,
+        "err": "SandboxException: 400: derived agent storage name is invalid: must match volume name rules \"^[a-z0-9][a-z0-9-]*[a-z0-9]$|^[a-z0-9]$\""
+      },
+      {
+        "tag": "outside_allowed",
+        "mountDir": "/aio/x",
+        "build_status": "ready",
+        "wait_s": 5.8,
+        "err": "SandboxException: 400: derived agent storage name is invalid: must match volume name rules \"^[a-z0-9][a-z0-9-]*[a-z0-9]$|^[a-z0-9]$\""
+      },
+      {
+        "tag": "empty",
+        "mountDir": "",
+        "build_status": "ready",
+        "wait_s": 0.4,
+        "create_ok": true,
+        "sc": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "45172429-6518-4d80-a842-645e9733f04d",
+              "name": "10datastorge-meituan-p1-a2-empty-1222094628",
+              "size": 10,
+              "mountDir": "/workspace",
+              "readOnly": false
+            }
+          ]
+        },
+        "lsblk": "vdc 10G",
+        "df_mount": "tmpfs          tmpfs     2.0G  8.0K  2.0G   1% /etc/hosts",
+        "workspace_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:47 /workspace",
+        "etc_check": "NO_ETC_X"
+      },
+      {
+        "tag": "tmp_legal",
+        "mountDir": "/tmp/p1dir",
+        "build_status": "ready",
+        "wait_s": 0.4,
+        "err": "SandboxException: 400: derived agent storage name is invalid: must match volume name rules \"^[a-z0-9][a-z0-9-]*[a-z0-9]$|^[a-z0-9]$\""
+      },
+      {
+        "tag": "data_legal",
+        "mountDir": "/data",
+        "build_status": "ready",
+        "wait_s": 0.4,
+        "err": "SandboxException: 400: derived agent storage name is invalid: must match volume name rules \"^[a-z0-9][a-z0-9-]*[a-z0-9]$|^[a-z0-9]$\""
+      }
+    ]
+  },
+  "A8": {
+    "status": "blocked",
+    "reason": "公开 API 无创建/查询存储模板接口；当前唯一存储模板 10datastorge 规格固定 10GiB（实测 df 9.7G），无法构造 1GiB/32GiB/越界规格",
+    "existing_size_check": "10datastorge → lsblk vdc 10G / df 9.7G ext4"
+  },
+  "C5": {
+    "key": "p0-c5-1222094628",
+    "sid": "a6648f87-c7d3-4c80-9bf2-1065d9c85b1e",
+    "sha_before": "91407eac6d960eaab628dfc61ddd48719fe46260bc64140a77947bd8df3721a3  /mnt/ttl.txt",
+    "gone_after_s": 64.2,
+    "states": [
+      [
+        3.3,
+        "running"
+      ]
+    ],
+    "recreate_wait_s": 0.0,
+    "errs": 0,
+    "err_sample": [],
+    "sc2": {
+      "agentStorageMounts": [
+        {
+          "agentStorageID": "e036411a-4360-45be-89eb-df15d3164704",
+          "name": "10datastorge-meituan-p0-c5-1222094628",
+          "size": 10,
+          "mountDir": "/mnt",
+          "readOnly": false
+        }
+      ]
+    },
+    "marker_after": "ttl-marker-1222094628",
+    "sha_after": "91407eac6d960eaab628dfc61ddd48719fe46260bc64140a77947bd8df3721a3  /mnt/ttl.txt"
+  },
+  "E3": {
+    "key": "p0-e3-1222094628",
+    "mounts": "|-/mnt                 sandbox-disk                     autofs",
+    "workspace": "NO_WORKSPACE",
+    "system_dirs": "lrwxrwxrwx  1 root root    7 Jan  1  1970 /bin -> usr/bin\ndrwxr-xr-x  1 root root 4096 Dec 21 12:10 /etc\ndrwx------  5 root root  160 Jan  1  1970 /root\ndrwxr-xr-x 12 root root  194 Jan  1  1970 /usr\nroot root 755\nroot root 755\nroot root 700",
+    "umount_try": "EXIT=0\nSTILL_ACCESSIBLE",
+    "remount_check": "NOT_MOUNTED"
+  }
+}

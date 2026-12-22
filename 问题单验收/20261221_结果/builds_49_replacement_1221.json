@@ -1,0 +1,51 @@
+[
+  {
+    "buildID": "e04756af-dc66-4aff-9753-4e06260ab5d3",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.missionpinball_1776_mpf-1104:latest",
+    "status": "building",
+    "start_http": 202,
+    "error": null
+  },
+  {
+    "buildID": "7ecdb07d-adb9-471b-8dbb-22bc728678ae",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.psf_1776_black-3745:latest",
+    "status": "building",
+    "start_http": 202,
+    "error": null
+  },
+  {
+    "buildID": "9c5f8025-958d-4824-aae5-bc5a721a5743",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.conan-io_1776_conan-4380:latest",
+    "status": "building",
+    "start_http": 202,
+    "error": null
+  },
+  {
+    "buildID": "5ccfa4d3-ae9e-4082-a9d7-386074046592",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.hewlettpackard_1776_oneview-python-65:latest",
+    "status": "building",
+    "start_http": 202,
+    "error": null
+  },
+  {
+    "buildID": "e0a03b69-6d52-4e50-912c-2aa2094ccad9",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.numpy_1776_numpydoc-143:latest",
+    "status": "building",
+    "start_http": 202,
+    "error": null
+  },
+  {
+    "buildID": "50435c07-3f31-4474-8b68-bb8aa743686c",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.genericmappingtools_1776_pygmt-1530:latest",
+    "status": "building",
+    "start_http": 202,
+    "error": null
+  },
+  {
+    "buildID": "e8f4a190-146b-4706-bab9-f477aa9269e0",
+    "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.valvepython_1776_steam-359:latest",
+    "status": "building",
+    "start_http": 202,
+    "error": null
+  }
+]

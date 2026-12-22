@@ -1,0 +1,18 @@
+{
+  "templateID": "50f792a8-08ae-404f-b287-1b3b126c258d",
+  "buildID": "6b1325e6-0a35-41c1-bd1e-d5fb43c3d48d",
+  "name": "issues-single-1221",
+  "description": "单快照问题单验收",
+  "image": "swr.cn-north-4.myhuaweicloud.com/whh-poc/swerebench/sweb.eval.x86_64.hynek_1776_structlog-478:latest",
+  "status": "ready",
+  "storageConfig": {
+    "agentStorageMounts": [
+      {
+        "storageTemplateName": "10datastorge",
+        "mountDir": "/mnt",
+        "readOnly": false,
+        "reuseKey": "issues-single-1221"
+      }
+    ]
+  }
+}

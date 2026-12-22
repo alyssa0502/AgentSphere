@@ -1,0 +1,10 @@
+{
+  "key": "p0-c6p-1222095254",
+  "kill_while_paused": "OK",
+  "recreate_wait_s": 1.53,
+  "errs": 1,
+  "err_sample": [
+    "409: agentStorage 10datastorge-meituan-p0-c6p-1222095254 status inbound does not allow reuse, only an available derived storage can be reused"
+  ],
+  "marker_after": "paused-kill-1222095254"
+}

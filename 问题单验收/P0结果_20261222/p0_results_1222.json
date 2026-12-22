@@ -1,0 +1,347 @@
+{
+  "B1": {
+    "key": "p0-b1-1222092553",
+    "steps": [],
+    "first": {
+      "sid": "2a08e864-b10c-4a2d-8f69-d21a00ca062f",
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-b1-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "9a73b7e9-8358-4a9f-8bdb-c1c168116f49",
+              "name": "10datastorge-meituan-p0-b1-1222092553",
+              "size": 10,
+              "mountDir": "/mnt",
+              "readOnly": false
+            }
+          ]
+        },
+        "timeout": 300
+      },
+      "disk": "vdc 10G /mnt",
+      "sha": "b6dc1440216d4d5d015ea04a0fa0c42211807793969c5ac680bae11e38b18a67  /mnt/marker.txt\n21"
+    },
+    "recreate_ok": false,
+    "recreate_err": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b1-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+    "kill1": "True"
+  },
+  "B4": {
+    "key": "p0-b4-1222092553",
+    "A": {
+      "sid": "892735a9-57bd-4723-af26-bef0b627ed7c",
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-b4-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "ff5192f4-149b-4952-85a3-d384e5e71580",
+              "name": "10datastorge-meituan-p0-b4-1222092553",
+              "size": 10,
+              "mountDir": "/mnt",
+              "readOnly": false
+            }
+          ]
+        },
+        "timeout": 300
+      },
+      "disk": "vdc 10G"
+    },
+    "B_create": "REJECTED SandboxException: 409: agentStorage 10datastorge-meituan-p0-b4-1222092553 status inbound does not allow reuse, only an available derived storage can be reused"
+  },
+  "B5": {
+    "key": "p0-b5-1222092553",
+    "rounds": [
+      {
+        "i": 0,
+        "ok_create": true,
+        "id": "7a260d05-aa22-480c-ba84-66d8073e2f35",
+        "name": "10datastorge-meituan-p0-b5-1222092553",
+        "kill_ms": 119.1,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 1,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 2,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 3,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 4,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 5,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 6,
+        "ok_create": true,
+        "id": "7a260d05-aa22-480c-ba84-66d8073e2f35",
+        "name": "10datastorge-meituan-p0-b5-1222092553",
+        "kill_ms": 112.2,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 7,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 8,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      },
+      {
+        "i": 9,
+        "error": "SandboxException: 409: agentStorage 10datastorge-meituan-p0-b5-1222092553 status inbound does not allow reuse, only an available derived storage can be reused",
+        "ok_recreate": false
+      }
+    ]
+  },
+  "C1": {
+    "key": "p0-c1-1222092553",
+    "before": {
+      "sid": "b5b9c8a9-db70-481a-a83c-027c6ff6338e",
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-c1-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "5d7b2ae6-619d-40c7-9bf4-e12c3d20c9a3",
+              "name": "10datastorge-meituan-p0-c1-1222092553",
+              "size": 10,
+              "mountDir": "/mnt",
+              "readOnly": false
+            }
+          ]
+        },
+        "timeout": 300
+      },
+      "disk": "vdc 10G /mnt",
+      "sha": "4ac3e07ea63c57aaf6141866b72e70476767e42a0f57ca2e22fe443bf6e8175e  /mnt/c1.txt"
+    },
+    "pause_s": 0.48,
+    "after_pause_info": {
+      "state": "paused",
+      "metadata": {
+        "issues-single-1221": "p0-c1-1222092553",
+        "purpose": "issues-acceptance"
+      },
+      "storageConfig": {
+        "agentStorageMounts": [
+          {
+            "agentStorageID": "5d7b2ae6-619d-40c7-9bf4-e12c3d20c9a3",
+            "name": "10datastorge-meituan-p0-c1-1222092553",
+            "size": 10,
+            "mountDir": "/mnt",
+            "readOnly": false
+          }
+        ]
+      },
+      "timeout": 300
+    },
+    "connect_s": 0.798,
+    "after": {
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-c1-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "5d7b2ae6-619d-40c7-9bf4-e12c3d20c9a3",
+              "name": "10datastorge-meituan-p0-c1-1222092553",
+              "size": 10,
+              "mountDir": "/mnt",
+              "readOnly": false
+            }
+          ]
+        },
+        "timeout": 300
+      },
+      "disk": "vdc 10G /mnt",
+      "sha": "4ac3e07ea63c57aaf6141866b72e70476767e42a0f57ca2e22fe443bf6e8175e  /mnt/c1.txt"
+    },
+    "write_after": "2 /mnt/c1.txt"
+  },
+  "C3": {
+    "key": "p0-c3-1222092553",
+    "before": {
+      "sid": "5788efe2-66dc-4961-9d34-2b8aa9b11826",
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-c3-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "1cfeb9a5-d7a8-4eeb-b874-45793a23b12d",
+              "name": "10datastorge-meituan-p0-c3-1222092553",
+              "size": 10,
+              "mountDir": "/mnt",
+              "readOnly": false
+            }
+          ]
+        },
+        "timeout": 300
+      },
+      "disk": "vdc 10G /mnt"
+    },
+    "raw_connect": {
+      "http": 201,
+      "resp": {
+        "templateID": "50f792a8-08ae-404f-b287-1b3b126c258d",
+        "sandboxID": "5788efe2-66dc-4961-9d34-2b8aa9b11826",
+        "clientID": "deprecated-and-not-supported",
+        "envdVersion": "0.6.1",
+        "envdAccessToken": "<redacted>",
+        "trafficAccessToken": "<redacted>"
+      }
+    },
+    "after_connect_info": {
+      "state": "running",
+      "metadata": {
+        "issues-single-1221": "p0-c3-1222092553",
+        "purpose": "issues-acceptance"
+      },
+      "storageConfig": {
+        "agentStorageMounts": [
+          {
+            "agentStorageID": "1cfeb9a5-d7a8-4eeb-b874-45793a23b12d",
+            "name": "10datastorge-meituan-p0-c3-1222092553",
+            "size": 10,
+            "mountDir": "/mnt",
+            "readOnly": false
+          }
+        ]
+      },
+      "timeout": 300
+    },
+    "after_disk": "vdc 10G /mnt",
+    "marker": "c3-orig-1222092553",
+    "data_dir": "NO_DATA_MNT"
+  },
+  "A6": {
+    "old_build_no_metadata": {
+      "ref": "50f792a8-08ae-404f-b287-1b3b126c258d:ef1f11b8-4e25-4c3d-9bc7-fd403aa1f58a",
+      "md": {},
+      "ok": true,
+      "info": {
+        "state": "running",
+        "metadata": {
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {},
+        "timeout": 120
+      },
+      "disk": "NO_DISK"
+    },
+    "old_build_with_metadata": {
+      "ref": "50f792a8-08ae-404f-b287-1b3b126c258d:ef1f11b8-4e25-4c3d-9bc7-fd403aa1f58a",
+      "md": {
+        "issues-single-1221": "p0-a6-old-1222092553"
+      },
+      "ok": true,
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-a6-old-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {},
+        "timeout": 120
+      },
+      "disk": "NO_DISK"
+    },
+    "new_build_no_metadata": {
+      "ref": "50f792a8-08ae-404f-b287-1b3b126c258d:6b1325e6-0a35-41c1-bd1e-d5fb43c3d48d",
+      "md": {},
+      "ok": false,
+      "error": "SandboxException: 400: metadata does not contain the key required by reuseKey: issues-single-1221"
+    },
+    "new_build_with_metadata": {
+      "ref": "50f792a8-08ae-404f-b287-1b3b126c258d:6b1325e6-0a35-41c1-bd1e-d5fb43c3d48d",
+      "md": {
+        "issues-single-1221": "p0-a6-new-1222092553"
+      },
+      "ok": true,
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-a6-new-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "7a69744a-5a4a-4bfd-89a9-7616569a1a5c",
+              "name": "10datastorge-meituan-p0-a6-new-1222092553",
+              "size": 10,
+              "mountDir": "/mnt",
+              "readOnly": false
+            }
+          ]
+        },
+        "timeout": 120
+      },
+      "disk": "vdc 10G"
+    },
+    "template_only_with_metadata": {
+      "ref": "50f792a8-08ae-404f-b287-1b3b126c258d",
+      "md": {
+        "issues-single-1221": "p0-a6-tpl-1222092553"
+      },
+      "ok": true,
+      "info": {
+        "state": "running",
+        "metadata": {
+          "issues-single-1221": "p0-a6-tpl-1222092553",
+          "purpose": "issues-acceptance"
+        },
+        "storageConfig": {
+          "agentStorageMounts": [
+            {
+              "agentStorageID": "ada10aaa-052d-4eb9-ab6f-d76f44d95c32",
+              "name": "10datastorge-meituan-p0-a6-tpl-1222092553",
+              "size": 10,
+              "mountDir": "/mnt",
+              "readOnly": false
+            }
+          ]
+        },
+        "timeout": 120
+      },
+      "disk": "vdc 10G"
+    }
+  }
+}

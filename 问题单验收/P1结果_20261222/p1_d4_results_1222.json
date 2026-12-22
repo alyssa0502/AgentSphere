@@ -1,0 +1,32 @@
+{
+  "tag": "1222095135",
+  "N": 50,
+  "phase1_create": {
+    "ok": 50,
+    "elapsed": 1.34,
+    "errors": []
+  },
+  "markers_written": 50,
+  "kill_elapsed": 0.36,
+  "phase2_immediate": {
+    "ok": 0,
+    "fail": 50,
+    "err_kinds": [
+      "SandboxException: 409: agentStorage 10datastorge-meituan-p0-d4-1222095135-0 status inbound does not allow reuse, only an",
+      "SandboxException: 409: agentStorage 10datastorge-meituan-p0-d4-1222095135-1 status inbound does not allow reuse, only an",
+      "SandboxException: 409: agentStorage 10datastorge-meituan-p0-d4-1222095135-10 status inbound does not allow reuse, only a",
+      "SandboxException: 409: agentStorage 10datastorge-meituan-p0-d4-1222095135-11 status inbound does not allow reuse, only a",
+      "SandboxException: 409: agentStorage 10datastorge-meituan-p0-d4-1222095135-12 status inbound does not allow reuse, only a"
+    ]
+  },
+  "phase3_retry_after_3s": {
+    "ok": 50,
+    "fail": 0,
+    "err_kinds": []
+  },
+  "verify": {
+    "markers_ok": 50,
+    "of": 50,
+    "bad": []
+  }
+}

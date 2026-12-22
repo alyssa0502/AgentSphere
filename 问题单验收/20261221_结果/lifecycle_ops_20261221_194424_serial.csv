@@ -1,0 +1,10 @@
+﻿phase,idx,sid,op,elapsed,status,off,detail
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,create,0.592,ok,0.592,ref=50f792a8-08ae-404f-b287-1b3b126c258d
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,create_verify,5.091,ok,5.683,attempt1
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,pause,0.617,ok,6.3,
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,verify_paused,0.105,ok,6.405,state=paused
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,resume,0.138,ok,6.543,connect(paused)
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,resume_verify,0.96,ok,7.503,attempt1
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,restart,-1,unsupported,7.503,SDK/平台无 restart 接口
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,update_timeout,0.103,ok,7.606,TTL+60s
+ops,0,08f3a080-0275-4172-bb74-76703f16acf0,kill,0.125,ok,7.731,

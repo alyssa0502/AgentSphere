@@ -1,0 +1,44 @@
+{
+  "tag": "1222093004",
+  "A1": {
+    "templateID": "753ed7ea-5d76-431d-ba58-fd45489e69f7",
+    "buildID": "aabbccc4-3fa3-4966-95f4-8291c1e16653",
+    "start_http": 202,
+    "start_resp": {},
+    "build_status": "ready",
+    "reason": {
+      "message": ""
+    },
+    "create_ok": true,
+    "sandbox": {
+      "state": "running",
+      "metadata": {
+        "a1key": "p0-a1-1222093004",
+        "purpose": "p0-evs-test"
+      },
+      "storageConfig": {
+        "agentStorageMounts": [
+          {
+            "agentStorageID": "509c1a55-2cc2-4199-9776-ffc270431f1f",
+            "name": "10datastorge-meituan-p0-a1-1222093004",
+            "size": 10,
+            "mountDir": "/workspace",
+            "readOnly": false
+          }
+        ]
+      }
+    },
+    "lsblk": "vdc 10G",
+    "workspace_findmnt": "/workspace sandbox-disk autofs rw,nosuid,nodev,relatime,fd=13,pgrp=0,timeout=0,minproto=5,maxproto=5,direct",
+    "workspace_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:31 /workspace",
+    "mnt_findmnt": "NO_MNT_MNT",
+    "df_workspace": "/dev/vdc       ext4  9.7G  4.0K  9.7G   1% /workspace",
+    "df_mnt": "overlay        overlay   30G  9.1M   28G   1% /"
+  },
+  "A7": {
+    "templateID": "ae1ec716-8464-4980-93a1-ef7b7bfab565",
+    "buildID": "c11af821-61d3-4eec-a422-9422e5bce0e5",
+    "start_http": 400,
+    "start_resp": "{'code': 400, 'message': 'storageConfig.agentStorageMounts count must not exceed 1, got 2', 'error_code': 'AgentSphere.0201'}"
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "tag": "invalid_root",
+    "configured_mountDir": "/root/x",
+    "buildID": "7976998c-6fe2-4a75-98c5-bd7526c8baff",
+    "ok": true,
+    "storageConfig": {
+      "agentStorageMounts": [
+        {
+          "agentStorageID": "0ea59811-2d13-4acc-abb1-a48b7d106991",
+          "name": "10datastorge-meituan-p1a2-0-1222",
+          "size": 10,
+          "mountDir": "/root/x",
+          "readOnly": false
+        }
+      ]
+    },
+    "lsblk": "vdc 10G",
+    "mounts": "|-/root/x              sandbox-disk                     autofs",
+    "target_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:47 /root/x\n/dev/vdc       ext4  9.7G  4.0K  9.7G   1% /root/x",
+    "root_home": "total 44\ndrwx------ 1 root root 4096 Dec 22 01:47 .\ndrwxr-xr-x 1 root root 4096 Dec 22 01:47 ..\n-rw-r--r-- 1 root root  672 Jan  1  1970 .bashrc\ndrwxr-xr-x 4 root root   59 Jan  1  1970 .cache\ndrwxr-xr-x 2 root root   76 Jan  1  1970 .conda\n-rw-r--r-- 1 root root   62 Jan  1  1970 .condarc\n-rw-r--r-- 1 root root   74 Jan  1  1970 .gitconfig\n---",
+    "write_test": "write-ok"
+  },
+  {
+    "tag": "invalid_etc",
+    "configured_mountDir": "/etc/x",
+    "buildID": "63c2e97c-58e1-4032-b3cb-a8de92bc166a",
+    "ok": true,
+    "storageConfig": {
+      "agentStorageMounts": [
+        {
+          "agentStorageID": "3b83b10c-d4b4-4bd0-bea2-0b49a9233fdc",
+          "name": "10datastorge-meituan-p1a2-1-1222",
+          "size": 10,
+          "mountDir": "/etc/x",
+          "readOnly": false
+        }
+      ]
+    },
+    "lsblk": "vdc 10G",
+    "mounts": "|-/etc/x               sandbox-disk                     autofs",
+    "target_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:47 /etc/x\n/dev/vdc       ext4  9.7G  4.0K  9.7G   1% /etc/x",
+    "root_home": "total 40\ndrwx------ 5 root root  160 Jan  1  1970 .\ndrwxr-xr-x 1 root root 4096 Dec 22 01:47 ..\n-rw-r--r-- 1 root root  672 Jan  1  1970 .bashrc\ndrwxr-xr-x 4 root root   59 Jan  1  1970 .cache\ndrwxr-xr-x 2 root root   76 Jan  1  1970 .conda\n-rw-r--r-- 1 root root   62 Jan  1  1970 .condarc\n-rw-r--r-- 1 root root   74 Jan  1  1970 .gitconfig\n---\ntotal 8\ndrwxr-xr-x 2 root root 4096 Jan  1  1970 .\ndrwxr-xr-x 1 root root 4096 Dec 22 01:47 ..",
+    "write_test": "write-ok"
+  },
+  {
+    "tag": "outside_allowed",
+    "configured_mountDir": "/aio/x",
+    "buildID": "c5a758e9-31fc-4226-b844-d1f832621953",
+    "ok": true,
+    "storageConfig": {
+      "agentStorageMounts": [
+        {
+          "agentStorageID": "7b602b23-2f8c-40d7-890b-cc61877c5e59",
+          "name": "10datastorge-meituan-p1a2-2-1222",
+          "size": 10,
+          "mountDir": "/aio/x",
+          "readOnly": false
+        }
+      ]
+    },
+    "lsblk": "vdc 10G",
+    "mounts": "|-/aio/x               sandbox-disk                     autofs",
+    "target_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:48 /aio/x\n/dev/vdc       ext4  9.7G  4.0K  9.7G   1% /aio/x",
+    "root_home": "total 40\ndrwx------ 5 root root  160 Jan  1  1970 .\ndrwxr-xr-x 1 root root 4096 Dec 22 01:48 ..\n-rw-r--r-- 1 root root  672 Jan  1  1970 .bashrc\ndrwxr-xr-x 4 root root   59 Jan  1  1970 .cache\ndrwxr-xr-x 2 root root   76 Jan  1  1970 .conda\n-rw-r--r-- 1 root root   62 Jan  1  1970 .condarc\n-rw-r--r-- 1 root root   74 Jan  1  1970 .gitconfig\n---",
+    "write_test": "write-ok"
+  },
+  {
+    "tag": "empty",
+    "configured_mountDir": "",
+    "buildID": "72ad7829-b1a7-4302-81d3-70280fce4716",
+    "ok": true,
+    "storageConfig": {
+      "agentStorageMounts": [
+        {
+          "agentStorageID": "ab7614be-5926-4a36-ab60-f6bbc4658301",
+          "name": "10datastorge-meituan-p1a2-3-1222",
+          "size": 10,
+          "mountDir": "/workspace",
+          "readOnly": false
+        }
+      ]
+    },
+    "lsblk": "vdc 10G",
+    "mounts": "|-/workspace           sandbox-disk                     autofs",
+    "target_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:47 /workspace\n/dev/vdc       ext4  9.7G  4.0K  9.7G   1% /workspace",
+    "root_home": "total 40\ndrwx------ 5 root root  160 Jan  1  1970 .\ndrwxr-xr-x 1 root root 4096 Dec 22 01:47 ..\n-rw-r--r-- 1 root root  672 Jan  1  1970 .bashrc\ndrwxr-xr-x 4 root root   59 Jan  1  1970 .cache\ndrwxr-xr-x 2 root root   76 Jan  1  1970 .conda\n-rw-r--r-- 1 root root   62 Jan  1  1970 .condarc\n-rw-r--r-- 1 root root   74 Jan  1  1970 .gitconfig\n---",
+    "write_test": "write-ok"
+  },
+  {
+    "tag": "tmp_legal",
+    "configured_mountDir": "/tmp/p1dir",
+    "buildID": "3844d30d-b4b6-40ac-855d-02c9a726da6a",
+    "ok": true,
+    "storageConfig": {
+      "agentStorageMounts": [
+        {
+          "agentStorageID": "b91d5945-e7c5-4696-9d95-fd890ebad216",
+          "name": "10datastorge-meituan-p1a2-4-1222",
+          "size": 10,
+          "mountDir": "/tmp/p1dir",
+          "readOnly": false
+        }
+      ]
+    },
+    "lsblk": "vdc 10G",
+    "mounts": "|-/tmp/p1dir           sandbox-disk                     autofs",
+    "target_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:47 /tmp/p1dir\n/dev/vdc       ext4  9.7G  4.0K  9.7G   1% /tmp/p1dir",
+    "root_home": "total 40\ndrwx------ 5 root root  160 Jan  1  1970 .\ndrwxr-xr-x 1 root root 4096 Dec 22 01:47 ..\n-rw-r--r-- 1 root root  672 Jan  1  1970 .bashrc\ndrwxr-xr-x 4 root root   59 Jan  1  1970 .cache\ndrwxr-xr-x 2 root root   76 Jan  1  1970 .conda\n-rw-r--r-- 1 root root   62 Jan  1  1970 .condarc\n-rw-r--r-- 1 root root   74 Jan  1  1970 .gitconfig\n---",
+    "write_test": "write-ok"
+  },
+  {
+    "tag": "data_legal",
+    "configured_mountDir": "/data",
+    "buildID": "59ca9ff8-fa71-459e-a680-81402fa3c0aa",
+    "ok": true,
+    "storageConfig": {
+      "agentStorageMounts": [
+        {
+          "agentStorageID": "ba7292e4-296b-4427-ac63-6308168af2a4",
+          "name": "10datastorge-meituan-p1a2-5-1222",
+          "size": 10,
+          "mountDir": "/data",
+          "readOnly": false
+        }
+      ]
+    },
+    "lsblk": "vdc 10G",
+    "mounts": "|-/data                sandbox-disk                     autofs",
+    "target_ls": "drwxr-xr-x 2 root root 0 Dec 22 01:48 /data\n/dev/vdc       ext4  9.7G  4.0K  9.7G   1% /data",
+    "root_home": "total 40\ndrwx------ 5 root root  160 Jan  1  1970 .\ndrwxr-xr-x 1 root root 4096 Dec 22 01:48 ..\n-rw-r--r-- 1 root root  672 Jan  1  1970 .bashrc\ndrwxr-xr-x 4 root root   59 Jan  1  1970 .cache\ndrwxr-xr-x 2 root root   76 Jan  1  1970 .conda\n-rw-r--r-- 1 root root   62 Jan  1  1970 .condarc\n-rw-r--r-- 1 root root   74 Jan  1  1970 .gitconfig\n---",
+    "write_test": "write-ok"
+  }
+]
