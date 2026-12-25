@@ -1,0 +1,283 @@
+{
+  "sandbox_id": "30aee0c9-6c6e-4ebb-a851-858bcec3df77",
+  "sfs": "/data/person-agent",
+  "phases": {
+    "prep": {
+      "local_seq_write_1m_qd16": {
+        "bw_MiB_s": 183.45,
+        "iops": 183.4,
+        "lat_mean_ms": 81.18
+      },
+      "local_seq_read_1m_qd16": {
+        "bw_MiB_s": 187.41,
+        "iops": 187.4,
+        "lat_mean_ms": 79.45
+      },
+      "pip_download_s": 24.03,
+      "pip_download_out": "Successfully downloaded fastapi uvicorn sqlalchemy pydantic pydantic-core numpy pandas httpx httpcore annotated-doc annotated-types anyio click h11 idna opentelemetry-api python-dateutil starlette typing-extensions typing-inspection certifi tzdata\n\n[notice] A new release of pip is available: 24.0 -> 26.3.1\n[notice] To update, run: pip install --upgrade pip\n22\n36\t/root/wheels",
+      "copy_to_sfs": "CP_MS=439\n-rw-r--r-- 1 root root 36219907 Dec 25  2026 /data/person-agent/wheels.tar.gz\n-rw-r--r-- 1 root root 36219907 Dec 25 08:26 /root/wheels.tar.gz\n22\n36\t/data/person-agent/wheels"
+    },
+    "install": [
+      {
+        "combo": "local_wheels__local_venv",
+        "wheels": "/root/wheels",
+        "venv": "/opt/app_local",
+        "raw": "VENV_MS=2412 INSTALL_MS=8475 TOTAL_MS=10887\nFILES=8484 SIZE_MB=215\nIMPORT_OK",
+        "venv_ms": 2412,
+        "install_ms": 8475,
+        "total_ms": 10887,
+        "files": 8484,
+        "size_mb": 215,
+        "import_ok": true
+      },
+      {
+        "combo": "sfs_wheels__local_venv",
+        "wheels": "/data/person-agent/wheels",
+        "venv": "/opt/app_local_from_sfs",
+        "raw": "VENV_MS=2257 INSTALL_MS=8696 TOTAL_MS=10953\nFILES=8484 SIZE_MB=215\nIMPORT_OK",
+        "venv_ms": 2257,
+        "install_ms": 8696,
+        "total_ms": 10953,
+        "files": 8484,
+        "size_mb": 215,
+        "import_ok": true
+      },
+      {
+        "combo": "local_wheels__sfs_venv",
+        "wheels": "/root/wheels",
+        "venv": "/data/person-agent/app_sfs",
+        "raw": "VENV_MS=14290 INSTALL_MS=81804 TOTAL_MS=96095\nFILES=8484 SIZE_MB=215\nIMPORT_OK",
+        "venv_ms": 14290,
+        "install_ms": 81804,
+        "total_ms": 96095,
+        "files": 8484,
+        "size_mb": 215,
+        "import_ok": true
+      },
+      {
+        "combo": "sfs_wheels__sfs_venv",
+        "wheels": "/data/person-agent/wheels",
+        "venv": "/data/person-agent/app_sfs_all",
+        "raw": "VENV_MS=13414 INSTALL_MS=77141 TOTAL_MS=90555\nFILES=8484 SIZE_MB=215\nIMPORT_OK",
+        "venv_ms": 13414,
+        "install_ms": 77141,
+        "total_ms": 90555,
+        "files": 8484,
+        "size_mb": 215,
+        "import_ok": true
+      }
+    ],
+    "startup": {
+      "uvicorn": {
+        "local": [
+          {
+            "ms": 2252,
+            "ok": true,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0,
+            "mode": "cold",
+            "run": 1
+          },
+          {
+            "ms": 1986,
+            "ok": true,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0,
+            "mode": "cold",
+            "run": 2
+          },
+          {
+            "ms": 2024,
+            "ok": true,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0,
+            "mode": "cold",
+            "run": 3
+          },
+          {
+            "ms": 760,
+            "ok": true,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0,
+            "mode": "warm",
+            "run": 1
+          },
+          {
+            "ms": 710,
+            "ok": true,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0,
+            "mode": "warm",
+            "run": 2
+          }
+        ],
+        "sfs": [
+          {
+            "ms": 3927,
+            "ok": true,
+            "nfs_ops": {
+              "GETATTR": 177,
+              "SETATTR": 1,
+              "LOOKUP": 1337,
+              "ACCESS": 1033,
+              "READ": 1043,
+              "WRITE": 1
+            },
+            "eth_rx_MiB": 47.27,
+            "mode": "cold",
+            "run": 1
+          },
+          {
+            "ms": 3485,
+            "ok": true,
+            "nfs_ops": {
+              "GETATTR": 175,
+              "LOOKUP": 1336,
+              "ACCESS": 1032,
+              "READ": 1044
+            },
+            "eth_rx_MiB": 47.26,
+            "mode": "cold",
+            "run": 2
+          },
+          {
+            "ms": 3659,
+            "ok": true,
+            "nfs_ops": {
+              "GETATTR": 175,
+              "LOOKUP": 1336,
+              "ACCESS": 1032,
+              "READ": 1044
+            },
+            "eth_rx_MiB": 47.26,
+            "mode": "cold",
+            "run": 3
+          },
+          {
+            "ms": 1769,
+            "ok": true,
+            "nfs_ops": {
+              "GETATTR": 1287,
+              "LOOKUP": 401,
+              "ACCESS": 1032
+            },
+            "eth_rx_MiB": 0.45,
+            "mode": "warm",
+            "run": 1
+          },
+          {
+            "ms": 1831,
+            "ok": true,
+            "nfs_ops": {
+              "GETATTR": 1203,
+              "LOOKUP": 401,
+              "ACCESS": 1032
+            },
+            "eth_rx_MiB": 0.43,
+            "mode": "warm",
+            "run": 2
+          }
+        ]
+      },
+      "import": {
+        "local": [
+          {
+            "mode": "cold",
+            "ms": 1532,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0
+          },
+          {
+            "mode": "cold",
+            "ms": 1513,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0
+          },
+          {
+            "mode": "cold",
+            "ms": 1513,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0
+          },
+          {
+            "mode": "warm",
+            "ms": 522,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0
+          },
+          {
+            "mode": "warm",
+            "ms": 520,
+            "nfs_ops": {},
+            "eth_rx_MiB": 0.0
+          }
+        ],
+        "sfs": [
+          {
+            "mode": "cold",
+            "ms": 3011,
+            "nfs_ops": {
+              "GETATTR": 162,
+              "LOOKUP": 1251,
+              "ACCESS": 974,
+              "READ": 999
+            },
+            "eth_rx_MiB": 46.47
+          },
+          {
+            "mode": "cold",
+            "ms": 2562,
+            "nfs_ops": {
+              "GETATTR": 162,
+              "LOOKUP": 1251,
+              "ACCESS": 974,
+              "READ": 999
+            },
+            "eth_rx_MiB": 46.47
+          },
+          {
+            "mode": "cold",
+            "ms": 2765,
+            "nfs_ops": {
+              "GETATTR": 162,
+              "LOOKUP": 1251,
+              "ACCESS": 974,
+              "READ": 999
+            },
+            "eth_rx_MiB": 46.47
+          },
+          {
+            "mode": "warm",
+            "ms": 1233,
+            "nfs_ops": {
+              "GETATTR": 900,
+              "LOOKUP": 372,
+              "ACCESS": 974
+            },
+            "eth_rx_MiB": 0.37
+          },
+          {
+            "mode": "warm",
+            "ms": 1433,
+            "nfs_ops": {
+              "GETATTR": 1406,
+              "LOOKUP": 372,
+              "ACCESS": 974
+            },
+            "eth_rx_MiB": 0.46
+          }
+        ]
+      },
+      "tar_extract": {
+        "local": {
+          "ms": 248,
+          "raw": "TAR_MS=248\n22"
+        },
+        "sfs": {
+          "ms": 406,
+          "raw": "TAR_MS=406\n22"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+fio: fio-3.33
+local_seq_write_1m_qd16 {'bw_MiB_s': 183.45, 'iops': 183.4, 'lat_mean_ms': 81.18}
+local_seq_read_1m_qd16 {'bw_MiB_s': 187.41, 'iops': 187.4, 'lat_mean_ms': 79.45}
+download: 24.03 s Successfully downloaded fastapi uvicorn sqlalchemy pydantic pydantic-core numpy pandas httpx httpcore annotated-doc annotated-types anyio click h11 idna opentelemetry-api python-dateutil starlette typing-extensions typing-inspection certifi tzdata |  | [notice] A new release of pip is available: 24.0 -> 26.3.1 | [notice] To update, run: pip install --upgrade pip | 22 | 36	/root/wheels
+copy: CP_MS=439 | -rw-r--r-- 1 root root 36219907 Dec 25  2026 /data/person-agent/wheels.tar.gz | -rw-r--r-- 1 root root 36219907 Dec 25 08:26 /root/wheels.tar.gz | 22 | 36	/data/person-agent/wheels
+SAVED C:\Users\Administrator\agentsphere-demo\pkg_startup_results_1225.json
+
+=== install local_wheels__local_venv: wheels=/root/wheels venv=/opt/app_local ===
+VENV_MS=2412 INSTALL_MS=8475 TOTAL_MS=10887
+FILES=8484 SIZE_MB=215
+IMPORT_OK
+
+=== install sfs_wheels__local_venv: wheels=/data/person-agent/wheels venv=/opt/app_local_from_sfs ===
+VENV_MS=2257 INSTALL_MS=8696 TOTAL_MS=10953
+FILES=8484 SIZE_MB=215
+IMPORT_OK
+
+=== install local_wheels__sfs_venv: wheels=/root/wheels venv=/data/person-agent/app_sfs ===
+VENV_MS=14290 INSTALL_MS=81804 TOTAL_MS=96095
+FILES=8484 SIZE_MB=215
+IMPORT_OK
+
+=== install sfs_wheels__sfs_venv: wheels=/data/person-agent/wheels venv=/data/person-agent/app_sfs_all ===
+VENV_MS=13414 INSTALL_MS=77141 TOTAL_MS=90555
+FILES=8484 SIZE_MB=215
+IMPORT_OK
+SAVED C:\Users\Administrator\agentsphere-demo\pkg_startup_results_1225.json
+uvicorn local cold#1: 2252ms ok=True nfs={} rx=0.0MiB
+uvicorn local cold#2: 1986ms ok=True nfs={} rx=0.0MiB
+uvicorn local cold#3: 2024ms ok=True nfs={} rx=0.0MiB
+uvicorn local warm#1: 760ms ok=True nfs={} rx=0.0MiB
+uvicorn local warm#2: 710ms ok=True nfs={} rx=0.0MiB
+uvicorn sfs cold#1: 3927ms ok=True nfs={'GETATTR': 177, 'SETATTR': 1, 'LOOKUP': 1337, 'ACCESS': 1033, 'READ': 1043, 'WRITE': 1} rx=47.27MiB
+uvicorn sfs cold#2: 3485ms ok=True nfs={'GETATTR': 175, 'LOOKUP': 1336, 'ACCESS': 1032, 'READ': 1044} rx=47.26MiB
+uvicorn sfs cold#3: 3659ms ok=True nfs={'GETATTR': 175, 'LOOKUP': 1336, 'ACCESS': 1032, 'READ': 1044} rx=47.26MiB
+uvicorn sfs warm#1: 1769ms ok=True nfs={'GETATTR': 1287, 'LOOKUP': 401, 'ACCESS': 1032} rx=0.45MiB
+uvicorn sfs warm#2: 1831ms ok=True nfs={'GETATTR': 1203, 'LOOKUP': 401, 'ACCESS': 1032} rx=0.43MiB
+import local cold: 1532ms nfs={} rx=0.0MiB
+import local cold: 1513ms nfs={} rx=0.0MiB
+import local cold: 1513ms nfs={} rx=0.0MiB
+import local warm: 522ms nfs={} rx=0.0MiB
+import local warm: 520ms nfs={} rx=0.0MiB
+import sfs cold: 3011ms nfs={'GETATTR': 162, 'LOOKUP': 1251, 'ACCESS': 974, 'READ': 999} rx=46.47MiB
+import sfs cold: 2562ms nfs={'GETATTR': 162, 'LOOKUP': 1251, 'ACCESS': 974, 'READ': 999} rx=46.47MiB
+import sfs cold: 2765ms nfs={'GETATTR': 162, 'LOOKUP': 1251, 'ACCESS': 974, 'READ': 999} rx=46.47MiB
+import sfs warm: 1233ms nfs={'GETATTR': 900, 'LOOKUP': 372, 'ACCESS': 974} rx=0.37MiB
+import sfs warm: 1433ms nfs={'GETATTR': 1406, 'LOOKUP': 372, 'ACCESS': 974} rx=0.46MiB
+tar extract from local: {'ms': 248, 'raw': 'TAR_MS=248\n22'}
+tar extract from sfs: {'ms': 406, 'raw': 'TAR_MS=406\n22'}
+SAVED C:\Users\Administrator\agentsphere-demo\pkg_startup_results_1225.json
+total 4
+drwxr-xr-x 2 root root    0 Dec 25 08:32 .
+drwxr-xr-x 3 root root 4096 Dec 25 08:23 ..
+
+killed 30aee0c9-6c6e-4ebb-a851-858bcec3df77
+SAVED C:\Users\Administrator\agentsphere-demo\pkg_startup_results_1225.json
