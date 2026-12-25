@@ -1,0 +1,50 @@
+[
+  {
+    "rw": "randread",
+    "qd": 1,
+    "iops": 978.9,
+    "bw_MiB_s": 3.82,
+    "lat_mean_ms": 1.01,
+    "lat_p99_ms": 3.0
+  },
+  {
+    "rw": "randread",
+    "qd": 8,
+    "iops": 3618.9,
+    "bw_MiB_s": 14.14,
+    "lat_mean_ms": 2.2,
+    "lat_p99_ms": 5.87
+  },
+  {
+    "rw": "randread",
+    "qd": 32,
+    "iops": 3560.8,
+    "bw_MiB_s": 13.91,
+    "lat_mean_ms": 8.97,
+    "lat_p99_ms": 34.34
+  },
+  {
+    "rw": "randwrite",
+    "qd": 1,
+    "iops": 652.0,
+    "bw_MiB_s": 2.55,
+    "lat_mean_ms": 1.51,
+    "lat_p99_ms": 5.87
+  },
+  {
+    "rw": "randwrite",
+    "qd": 8,
+    "iops": 3429.4,
+    "bw_MiB_s": 13.4,
+    "lat_mean_ms": 2.32,
+    "lat_p99_ms": 5.67
+  },
+  {
+    "rw": "randwrite",
+    "qd": 32,
+    "iops": 3532.5,
+    "bw_MiB_s": 13.8,
+    "lat_mean_ms": 9.05,
+    "lat_p99_ms": 18.48
+  }
+]

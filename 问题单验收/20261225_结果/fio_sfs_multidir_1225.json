@@ -1,0 +1,233 @@
+{
+  "share": "23276952-f76e-11f1-b602-fa16520f410a",
+  "sandboxes": [
+    "c8d1e846-8e33-466e-88c4-712ff3e714cb",
+    "1cae6a1c-23d3-49a2-a8cc-cef733b84fc4",
+    "b26da83c-2e4a-4b02-835b-0e434230f61e",
+    "6b047a78-c3d2-49ce-9de2-cc37fc5d1ca6"
+  ],
+  "started_at": "2026-12-25 16:16:37",
+  "scenarios": [
+    {
+      "scenario": "W-diff-dir (4 sandboxes, own 1GiB file, own dir /test/test1..4)",
+      "n": 4,
+      "rw": "write",
+      "size": "1G",
+      "runtime": null,
+      "wall_s": 36.78,
+      "aggregate_MiB_s": 115.36,
+      "per_sb": [
+        {
+          "sb": 1,
+          "bw_MiB_s": 29.86,
+          "iops": 29.9,
+          "lat_mean_ms": 535.51,
+          "wall_s": 34.76
+        },
+        {
+          "sb": 2,
+          "bw_MiB_s": 29.04,
+          "iops": 29.0,
+          "lat_mean_ms": 549.82,
+          "wall_s": 35.75
+        },
+        {
+          "sb": 3,
+          "bw_MiB_s": 28.22,
+          "iops": 28.2,
+          "lat_mean_ms": 566.79,
+          "wall_s": 36.78
+        },
+        {
+          "sb": 4,
+          "bw_MiB_s": 28.24,
+          "iops": 28.2,
+          "lat_mean_ms": 565.49,
+          "wall_s": 36.75
+        }
+      ]
+    },
+    {
+      "scenario": "R-diff-dir (4 sandboxes, own 1GiB file, own dir)",
+      "n": 4,
+      "rw": "read",
+      "size": "1G",
+      "runtime": 12,
+      "wall_s": 13.27,
+      "aggregate_MiB_s": 118.43,
+      "per_sb": [
+        {
+          "sb": 1,
+          "bw_MiB_s": 30.4,
+          "iops": 30.4,
+          "lat_mean_ms": 525.56,
+          "wall_s": 13.27
+        },
+        {
+          "sb": 2,
+          "bw_MiB_s": 27.87,
+          "iops": 27.9,
+          "lat_mean_ms": 573.5,
+          "wall_s": 13.16
+        },
+        {
+          "sb": 3,
+          "bw_MiB_s": 30.59,
+          "iops": 30.6,
+          "lat_mean_ms": 522.59,
+          "wall_s": 13.11
+        },
+        {
+          "sb": 4,
+          "bw_MiB_s": 29.57,
+          "iops": 29.6,
+          "lat_mean_ms": 540.59,
+          "wall_s": 13.15
+        }
+      ]
+    },
+    {
+      "scenario": "R-same-file (4 sandboxes, SAME 1GiB file in /test/test1)",
+      "n": 4,
+      "rw": "read",
+      "size": "1G",
+      "runtime": 12,
+      "wall_s": 12.97,
+      "aggregate_MiB_s": 117.59,
+      "per_sb": [
+        {
+          "sb": 1,
+          "bw_MiB_s": 29.3,
+          "iops": 29.3,
+          "lat_mean_ms": 545.54,
+          "wall_s": 12.95
+        },
+        {
+          "sb": 2,
+          "bw_MiB_s": 29.95,
+          "iops": 29.9,
+          "lat_mean_ms": 533.75,
+          "wall_s": 12.94
+        },
+        {
+          "sb": 3,
+          "bw_MiB_s": 29.89,
+          "iops": 29.9,
+          "lat_mean_ms": 534.8,
+          "wall_s": 12.86
+        },
+        {
+          "sb": 4,
+          "bw_MiB_s": 28.45,
+          "iops": 28.4,
+          "lat_mean_ms": 561.71,
+          "wall_s": 12.97
+        }
+      ]
+    },
+    {
+      "scenario": "W-same-dir (4 sandboxes, separate 256M files, SAME dir /test/test1)",
+      "n": 4,
+      "rw": "write",
+      "size": "256M",
+      "runtime": 12,
+      "wall_s": 13.02,
+      "aggregate_MiB_s": 117.22,
+      "per_sb": [
+        {
+          "sb": 1,
+          "bw_MiB_s": 30.09,
+          "iops": 30.1,
+          "lat_mean_ms": 531.46,
+          "wall_s": 13.02
+        },
+        {
+          "sb": 2,
+          "bw_MiB_s": 30.33,
+          "iops": 30.3,
+          "lat_mean_ms": 527.32,
+          "wall_s": 13.02
+        },
+        {
+          "sb": 3,
+          "bw_MiB_s": 29.12,
+          "iops": 29.1,
+          "lat_mean_ms": 549.16,
+          "wall_s": 13.01
+        },
+        {
+          "sb": 4,
+          "bw_MiB_s": 27.68,
+          "iops": 27.7,
+          "lat_mean_ms": 577.68,
+          "wall_s": 13.02
+        }
+      ]
+    },
+    {
+      "scenario": "R-same-dir-difffile (4 sandboxes, separate 256M files, SAME dir /test/test1)",
+      "n": 4,
+      "rw": "read",
+      "size": "256M",
+      "runtime": 12,
+      "wall_s": 13.19,
+      "aggregate_MiB_s": 115.78,
+      "per_sb": [
+        {
+          "sb": 1,
+          "bw_MiB_s": 29.67,
+          "iops": 29.7,
+          "lat_mean_ms": 538.85,
+          "wall_s": 13.15
+        },
+        {
+          "sb": 2,
+          "bw_MiB_s": 30.3,
+          "iops": 30.3,
+          "lat_mean_ms": 527.54,
+          "wall_s": 13.14
+        },
+        {
+          "sb": 3,
+          "bw_MiB_s": 29.24,
+          "iops": 29.2,
+          "lat_mean_ms": 546.58,
+          "wall_s": 13.14
+        },
+        {
+          "sb": 4,
+          "bw_MiB_s": 26.57,
+          "iops": 26.6,
+          "lat_mean_ms": 601.55,
+          "wall_s": 13.19
+        }
+      ]
+    },
+    {
+      "scenario": "R-same-file N=2 (2 sandboxes, SAME 1GiB file in /test/test1)",
+      "n": 2,
+      "rw": "read",
+      "size": "1G",
+      "runtime": 12,
+      "wall_s": 13.06,
+      "aggregate_MiB_s": 114.27,
+      "per_sb": [
+        {
+          "sb": 1,
+          "bw_MiB_s": 56.47,
+          "iops": 56.5,
+          "lat_mean_ms": 283.01,
+          "wall_s": 13.04
+        },
+        {
+          "sb": 2,
+          "bw_MiB_s": 57.8,
+          "iops": 57.8,
+          "lat_mean_ms": 276.48,
+          "wall_s": 13.06
+        }
+      ]
+    }
+  ],
+  "finished_at": "2026-12-25 16:18:20"
+}

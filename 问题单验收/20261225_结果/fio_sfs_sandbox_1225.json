@@ -1,0 +1,9 @@
+{
+  "sandbox_id": "841dd401-df39-403f-a271-33d9b83154cc",
+  "created_at": "2026-12-25 15:31:48",
+  "ref": "eefda6e5-e222-479b-b6db-24a73fca0878:ddf2eaa8-76f5-46f9-8457-59e8f7654984",
+  "sfs": "23276952-f76e-11f1-b602-fa16520f410a",
+  "share_path": "/test/test1",
+  "mount": "/data/person-agent",
+  "gw": "https://agent-gateway-x3x9-mrsdizlege.agentgateway.cn-north-4.huaweicloud-agentnetwork.com"
+}

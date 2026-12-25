@@ -1,0 +1,1093 @@
+{
+  "sandbox_id": "841dd401-df39-403f-a271-33d9b83154cc",
+  "mount": "/data/person-agent",
+  "workdir": "/data/person-agent/fio_bench_1225",
+  "mount_line": "23276952-f76e-11f1-b602-fa16520f410a.sfsturbo.internal:/test/test1 on /data/person-agent type nfs (rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,noresvport,proto=tcp,timeo=600,retrans=3,sec=sys,mountaddr=192.168.0.212,mountvers=3,mountproto=tcp,lookupcache=pos,local_lock=all,addr=192.168.0.212)",
+  "started_at": "2026-12-25 15:45:10",
+  "tests": [
+    {
+      "test": "seq_write_1m_qd1",
+      "desc": "顺序写 1M 队列深度1 直写",
+      "rw": "write",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 1,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 109.32,
+      "bw_MB_s": 114.63,
+      "iops": 109.3,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 9.37,
+      "clat_mean_us": 8973.2,
+      "clat_p99_us": 26083.3,
+      "lat_mean_us": 9145.5,
+      "cpu_usr": 0.0,
+      "cpu_sys": 0.8,
+      "wall_s": 9.83,
+      "eth0_rx_MiB": 1.7,
+      "eth0_tx_MiB": 1025.3,
+      "nfs": {
+        "WRITE": {
+          "ops": 1024,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 6,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        },
+        "ACCESS": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        }
+      }
+    },
+    {
+      "test": "seq_write_1m_qd16",
+      "desc": "顺序写 1M 队列深度16 直写",
+      "rw": "write",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 121.59,
+      "bw_MB_s": 127.49,
+      "iops": 121.6,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.42,
+      "clat_mean_us": 130495.8,
+      "clat_p99_us": 918552.6,
+      "lat_mean_us": 130669.0,
+      "cpu_usr": 0.0,
+      "cpu_sys": 1.4,
+      "wall_s": 8.8,
+      "eth0_rx_MiB": 1.3,
+      "eth0_tx_MiB": 1025.2,
+      "nfs": {
+        "WRITE": {
+          "ops": 1024,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 1959,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        },
+        "ACCESS": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        }
+      }
+    },
+    {
+      "test": "seq_write_1m_qd32",
+      "desc": "顺序写 1M 队列深度32 直写",
+      "rw": "write",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 32,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 121.8,
+      "bw_MB_s": 127.72,
+      "iops": 121.8,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.41,
+      "clat_mean_us": 261564.2,
+      "clat_p99_us": 952107.0,
+      "lat_mean_us": 261701.1,
+      "cpu_usr": 0.0,
+      "cpu_sys": 1.4,
+      "wall_s": 8.84,
+      "eth0_rx_MiB": 1.2,
+      "eth0_tx_MiB": 1025.2,
+      "nfs": {
+        "WRITE": {
+          "ops": 1024,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 11792,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        },
+        "ACCESS": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        }
+      }
+    },
+    {
+      "test": "seq_write_4m_qd16",
+      "desc": "顺序写 4M 队列深度16 直写",
+      "rw": "write",
+      "bs": "4M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 121.93,
+      "bw_MB_s": 127.86,
+      "iops": 30.5,
+      "io_MiB": 1024.0,
+      "total_ios": 256,
+      "runtime_s": 8.4,
+      "clat_mean_us": 520155.0,
+      "clat_p99_us": 1027604.5,
+      "lat_mean_us": 520713.1,
+      "cpu_usr": 0.2,
+      "cpu_sys": 0.9,
+      "wall_s": 8.95,
+      "eth0_rx_MiB": 1.4,
+      "eth0_tx_MiB": 1025.2,
+      "nfs": {
+        "WRITE": {
+          "ops": 1024,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 30348,
+          "retrans": 1024
+        },
+        "COMMIT": {
+          "ops": 256,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 308,
+          "retrans": 256
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        },
+        "ACCESS": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        }
+      }
+    },
+    {
+      "test": "seq_write_64k_qd16",
+      "desc": "顺序写 64K 队列深度16 直写",
+      "rw": "write",
+      "bs": "64K",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 107.26,
+      "bw_MB_s": 112.47,
+      "iops": 1716.1,
+      "io_MiB": 1024.0,
+      "total_ios": 16384,
+      "runtime_s": 9.55,
+      "clat_mean_us": 9303.1,
+      "clat_p99_us": 38535.2,
+      "lat_mean_us": 9321.0,
+      "cpu_usr": 0.2,
+      "cpu_sys": 1.7,
+      "wall_s": 9.98,
+      "eth0_rx_MiB": 5.1,
+      "eth0_tx_MiB": 1028.3,
+      "nfs": {
+        "WRITE": {
+          "ops": 16384,
+          "bytes_MiB": 1026.5,
+          "rtt_ms_sum": 378,
+          "retrans": 16384
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        },
+        "ACCESS": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        }
+      }
+    },
+    {
+      "test": "seq_write_1m_qd16_nj4",
+      "desc": "顺序写 1M 4进程×深度16 直写",
+      "rw": "write",
+      "bs": "1M",
+      "size": "256M",
+      "numjobs": 4,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 124.03,
+      "bw_MB_s": 130.06,
+      "iops": 124.0,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.26,
+      "clat_mean_us": 509554.0,
+      "clat_p99_us": 1019215.9,
+      "lat_mean_us": 509791.9,
+      "cpu_usr": 0.2,
+      "cpu_sys": 0.3,
+      "wall_s": 8.66,
+      "eth0_rx_MiB": 1.3,
+      "eth0_tx_MiB": 1025.2,
+      "nfs": {
+        "WRITE": {
+          "ops": 1024,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 33552,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 7,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 2,
+          "retrans": 7
+        },
+        "LOOKUP": {
+          "ops": 7,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 7
+        },
+        "ACCESS": {
+          "ops": 11,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 11
+        }
+      }
+    },
+    {
+      "test": "seq_write_1m_qd16_nj8",
+      "desc": "顺序写 1M 8进程×深度16 直写",
+      "rw": "write",
+      "bs": "1M",
+      "size": "128M",
+      "numjobs": 8,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 123.17,
+      "bw_MB_s": 129.15,
+      "iops": 123.2,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.31,
+      "clat_mean_us": 971225.3,
+      "clat_p99_us": 2038431.7,
+      "lat_mean_us": 971679.2,
+      "cpu_usr": 0.1,
+      "cpu_sys": 0.1,
+      "wall_s": 8.94,
+      "eth0_rx_MiB": 1.4,
+      "eth0_tx_MiB": 1025.2,
+      "nfs": {
+        "WRITE": {
+          "ops": 1024,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 47676,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 10,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 17,
+          "retrans": 10
+        },
+        "LOOKUP": {
+          "ops": 11,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 11
+        },
+        "ACCESS": {
+          "ops": 19,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 19
+        }
+      }
+    },
+    {
+      "test": "seq_write_1m_psync",
+      "desc": "顺序写 1M 同步IO psync 直写",
+      "rw": "write",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 1,
+      "direct": 1,
+      "ioengine": "psync",
+      "bw_MiB_s": 110.88,
+      "bw_MB_s": 116.27,
+      "iops": 110.9,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 9.23,
+      "clat_mean_us": 9011.7,
+      "clat_p99_us": 27394.0,
+      "lat_mean_us": 9015.7,
+      "cpu_usr": 0.0,
+      "cpu_sys": 0.8,
+      "wall_s": 9.55,
+      "eth0_rx_MiB": 1.7,
+      "eth0_tx_MiB": 1025.3,
+      "nfs": {
+        "WRITE": {
+          "ops": 1024,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 6,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        },
+        "ACCESS": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        }
+      }
+    },
+    {
+      "test": "seq_read_1m_qd1",
+      "desc": "顺序读 1M 队列深度1 直读",
+      "rw": "read",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 1,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 108.25,
+      "bw_MB_s": 113.5,
+      "iops": 108.2,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 9.46,
+      "clat_mean_us": 9155.5,
+      "clat_p99_us": 18481.2,
+      "lat_mean_us": 9236.4,
+      "cpu_usr": 0.0,
+      "cpu_sys": 0.8,
+      "wall_s": 9.9,
+      "eth0_rx_MiB": 1070.9,
+      "eth0_tx_MiB": 3.8,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 5,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "seq_read_1m_qd16",
+      "desc": "顺序读 1M 队列深度16 直读",
+      "rw": "read",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 117.81,
+      "bw_MB_s": 123.53,
+      "iops": 117.8,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.69,
+      "clat_mean_us": 134935.9,
+      "clat_p99_us": 530579.5,
+      "lat_mean_us": 135203.5,
+      "cpu_usr": 0.0,
+      "cpu_sys": 2.2,
+      "wall_s": 9.15,
+      "eth0_rx_MiB": 1070.8,
+      "eth0_tx_MiB": 3.0,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 42,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "seq_read_1m_qd32",
+      "desc": "顺序读 1M 队列深度32 直读",
+      "rw": "read",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 32,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 120.3,
+      "bw_MB_s": 126.14,
+      "iops": 120.3,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.51,
+      "clat_mean_us": 265044.3,
+      "clat_p99_us": 692060.2,
+      "lat_mean_us": 265276.8,
+      "cpu_usr": 0.0,
+      "cpu_sys": 2.1,
+      "wall_s": 8.88,
+      "eth0_rx_MiB": 1070.8,
+      "eth0_tx_MiB": 3.0,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 53,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "seq_read_4m_qd16",
+      "desc": "顺序读 4M 队列深度16 直读",
+      "rw": "read",
+      "bs": "4M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 120.5,
+      "bw_MB_s": 126.35,
+      "iops": 30.1,
+      "io_MiB": 1024.0,
+      "total_ios": 256,
+      "runtime_s": 8.5,
+      "clat_mean_us": 527017.6,
+      "clat_p99_us": 1002438.7,
+      "lat_mean_us": 527600.4,
+      "cpu_usr": 0.0,
+      "cpu_sys": 0.9,
+      "wall_s": 8.88,
+      "eth0_rx_MiB": 1070.8,
+      "eth0_tx_MiB": 3.4,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 339,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "seq_read_64k_qd16",
+      "desc": "顺序读 64K 队列深度16 直读",
+      "rw": "read",
+      "bs": "64K",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 119.14,
+      "bw_MB_s": 124.93,
+      "iops": 1906.2,
+      "io_MiB": 1024.0,
+      "total_ios": 16384,
+      "runtime_s": 8.6,
+      "clat_mean_us": 8354.2,
+      "clat_p99_us": 51642.4,
+      "lat_mean_us": 8391.1,
+      "cpu_usr": 0.1,
+      "cpu_sys": 6.5,
+      "wall_s": 8.98,
+      "eth0_rx_MiB": 1073.7,
+      "eth0_tx_MiB": 4.7,
+      "nfs": {
+        "READ": {
+          "ops": 16384,
+          "bytes_MiB": 2.4,
+          "rtt_ms_sum": 1056,
+          "retrans": 16384
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "seq_read_1m_qd16_nj4",
+      "desc": "顺序读 1M 4进程×深度16 直读",
+      "rw": "read",
+      "bs": "1M",
+      "size": "256M",
+      "numjobs": 4,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 119.86,
+      "bw_MB_s": 125.69,
+      "iops": 119.9,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.54,
+      "clat_mean_us": 530909.9,
+      "clat_p99_us": 1082130.4,
+      "lat_mean_us": 531199.9,
+      "cpu_usr": 0.0,
+      "cpu_sys": 0.5,
+      "wall_s": 8.89,
+      "eth0_rx_MiB": 1070.8,
+      "eth0_tx_MiB": 3.0,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 51,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 7,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 7
+        },
+        "LOOKUP": {
+          "ops": 5,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 5
+        },
+        "ACCESS": {
+          "ops": 6,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 1,
+          "retrans": 6
+        }
+      }
+    },
+    {
+      "test": "seq_read_1m_qd16_nj8",
+      "desc": "顺序读 1M 8进程×深度16 直读",
+      "rw": "read",
+      "bs": "1M",
+      "size": "128M",
+      "numjobs": 8,
+      "iodepth": 16,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 118.63,
+      "bw_MB_s": 124.39,
+      "iops": 118.6,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.63,
+      "clat_mean_us": 1062455.0,
+      "clat_p99_us": 2399141.9,
+      "lat_mean_us": 1063379.9,
+      "cpu_usr": 0.0,
+      "cpu_sys": 0.3,
+      "wall_s": 9.0,
+      "eth0_rx_MiB": 1070.8,
+      "eth0_tx_MiB": 3.4,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 109,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 13,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 13
+        },
+        "LOOKUP": {
+          "ops": 9,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 9
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "seq_read_1m_psync",
+      "desc": "顺序读 1M 同步IO psync 直读",
+      "rw": "read",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 1,
+      "direct": 1,
+      "ioengine": "psync",
+      "bw_MiB_s": 109.11,
+      "bw_MB_s": 114.41,
+      "iops": 109.1,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 9.38,
+      "clat_mean_us": 9163.6,
+      "clat_p99_us": 17956.9,
+      "lat_mean_us": 9163.7,
+      "cpu_usr": 0.0,
+      "cpu_sys": 0.8,
+      "wall_s": 9.71,
+      "eth0_rx_MiB": 1070.9,
+      "eth0_tx_MiB": 3.8,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 6,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "LOOKUP": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "rand_read_4k_qd32",
+      "desc": "随机读 4K 队列深度32 直读 15s",
+      "rw": "randread",
+      "bs": "4k",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 32,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 13.71,
+      "bw_MB_s": 14.38,
+      "iops": 3510.3,
+      "io_MiB": 208.6,
+      "total_ios": 53398,
+      "runtime_s": 15.21,
+      "clat_mean_us": 9105.1,
+      "clat_p99_us": 35913.7,
+      "lat_mean_us": 9114.7,
+      "cpu_usr": 0.2,
+      "cpu_sys": 2.2,
+      "wall_s": 15.57,
+      "eth0_rx_MiB": 225.8,
+      "eth0_tx_MiB": 12.2,
+      "nfs": {
+        "READ": {
+          "ops": 53398,
+          "bytes_MiB": 7.7,
+          "rtt_ms_sum": 2534,
+          "retrans": 53398
+        },
+        "GETATTR": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "LOOKUP": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "rand_write_4k_qd32",
+      "desc": "随机写 4K 队列深度32 直写 15s",
+      "rw": "randwrite",
+      "bs": "4k",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 32,
+      "direct": 1,
+      "ioengine": "libaio",
+      "bw_MiB_s": 13.82,
+      "bw_MB_s": 14.49,
+      "iops": 3537.7,
+      "io_MiB": 214.6,
+      "total_ios": 54944,
+      "runtime_s": 15.53,
+      "clat_mean_us": 9036.4,
+      "clat_p99_us": 19267.6,
+      "lat_mean_us": 9044.5,
+      "cpu_usr": 0.8,
+      "cpu_sys": 1.3,
+      "wall_s": 15.99,
+      "eth0_rx_MiB": 12.5,
+      "eth0_tx_MiB": 230.2,
+      "nfs": {
+        "WRITE": {
+          "ops": 54944,
+          "bytes_MiB": 223.0,
+          "rtt_ms_sum": 5846,
+          "retrans": 54944
+        },
+        "GETATTR": {
+          "ops": 2,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 2
+        },
+        "LOOKUP": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "buf_write_1m",
+      "desc": "缓冲写 1M + end_fsync",
+      "rw": "write",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 1,
+      "direct": 0,
+      "ioengine": "psync",
+      "bw_MiB_s": 121.82,
+      "bw_MB_s": 127.74,
+      "iops": 121.8,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.41,
+      "clat_mean_us": 7467.2,
+      "clat_p99_us": 60031.0,
+      "lat_mean_us": 7474.6,
+      "cpu_usr": 0.0,
+      "cpu_sys": 10.5,
+      "wall_s": 8.81,
+      "eth0_rx_MiB": 1.6,
+      "eth0_tx_MiB": 1025.4,
+      "nfs": {
+        "WRITE": {
+          "ops": 1025,
+          "bytes_MiB": 1024.2,
+          "rtt_ms_sum": 13666,
+          "retrans": 1025
+        },
+        "COMMIT": {
+          "ops": 94,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 145,
+          "retrans": 94
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        },
+        "ACCESS": {
+          "ops": 4,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 4
+        }
+      }
+    },
+    {
+      "test": "buf_read_cold_1m",
+      "desc": "缓冲读 1M 冷缓存(drop_caches)",
+      "rw": "read",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 1,
+      "direct": 0,
+      "ioengine": "psync",
+      "bw_MiB_s": 114.54,
+      "bw_MB_s": 120.11,
+      "iops": 114.5,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.94,
+      "clat_mean_us": 8728.2,
+      "clat_p99_us": 44302.3,
+      "lat_mean_us": 8728.3,
+      "cpu_usr": 0.0,
+      "cpu_sys": 5.0,
+      "wall_s": 9.7,
+      "eth0_rx_MiB": 1070.9,
+      "eth0_tx_MiB": 3.5,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 42,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    },
+    {
+      "test": "buf_read_warm_1m",
+      "desc": "缓冲读 1M 热缓存(刚读过)",
+      "rw": "read",
+      "bs": "1M",
+      "size": "1G",
+      "numjobs": 1,
+      "iodepth": 1,
+      "direct": 0,
+      "ioengine": "psync",
+      "bw_MiB_s": 114.77,
+      "bw_MB_s": 120.35,
+      "iops": 114.8,
+      "io_MiB": 1024.0,
+      "total_ios": 1024,
+      "runtime_s": 8.92,
+      "clat_mean_us": 8653.3,
+      "clat_p99_us": 46399.5,
+      "lat_mean_us": 8653.5,
+      "cpu_usr": 0.0,
+      "cpu_sys": 5.8,
+      "wall_s": 9.58,
+      "eth0_rx_MiB": 1070.9,
+      "eth0_tx_MiB": 3.2,
+      "nfs": {
+        "READ": {
+          "ops": 1024,
+          "bytes_MiB": 0.1,
+          "rtt_ms_sum": 57,
+          "retrans": 1024
+        },
+        "GETATTR": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "LOOKUP": {
+          "ops": 1,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 1
+        },
+        "ACCESS": {
+          "ops": 3,
+          "bytes_MiB": 0.0,
+          "rtt_ms_sum": 0,
+          "retrans": 3
+        }
+      }
+    }
+  ],
+  "finished_at": "2026-12-25 15:48:41"
+}

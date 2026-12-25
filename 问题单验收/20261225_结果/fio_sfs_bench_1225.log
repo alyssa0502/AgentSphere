@@ -1,0 +1,87 @@
+PREP: 23276952-f76e-11f1-b602-fa16520f410a.sfsturbo.internal:/test/test1 nfs   3.6T  4.0M  3.6T   1% /data/person-agent | 23276952-f76e-11f1-b602-fa16520f410a.sfsturbo.internal:/test/test1 on /data/person-agent type nfs (rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,noresvport,proto=tcp,timeo=600,retrans=3,sec=sys,mountaddr=192.168.0.212,mountvers=3,mountproto=tcp,lookupcache=pos,local_lock=all,addr=192.168.0.212)
+
+=== seq_write_1m_qd1 : 顺序写 1M 队列深度1 直写 ===
+  bw=109.32 MiB/s  iops=109.3  lat_mean=8973.2us  wall=9.83s  eth0 rx=1.7 tx=1025.3 MiB
+  nfs: {"WRITE": {"ops": 1024, "bytes_MiB": 1024.2, "rtt_ms_sum": 6, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}, "ACCESS": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}}
+
+=== seq_write_1m_qd16 : 顺序写 1M 队列深度16 直写 ===
+  bw=121.59 MiB/s  iops=121.6  lat_mean=130495.8us  wall=8.8s  eth0 rx=1.3 tx=1025.2 MiB
+  nfs: {"WRITE": {"ops": 1024, "bytes_MiB": 1024.2, "rtt_ms_sum": 1959, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}, "ACCESS": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}}
+
+=== seq_write_1m_qd32 : 顺序写 1M 队列深度32 直写 ===
+  bw=121.8 MiB/s  iops=121.8  lat_mean=261564.2us  wall=8.84s  eth0 rx=1.2 tx=1025.2 MiB
+  nfs: {"WRITE": {"ops": 1024, "bytes_MiB": 1024.2, "rtt_ms_sum": 11792, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}, "ACCESS": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}}
+
+=== seq_write_4m_qd16 : 顺序写 4M 队列深度16 直写 ===
+  bw=121.93 MiB/s  iops=30.5  lat_mean=520155.0us  wall=8.95s  eth0 rx=1.4 tx=1025.2 MiB
+  nfs: {"WRITE": {"ops": 1024, "bytes_MiB": 1024.2, "rtt_ms_sum": 30348, "retrans": 1024}, "COMMIT": {"ops": 256, "bytes_MiB": 0.0, "rtt_ms_sum": 308, "retrans": 256}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}, "ACCESS": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}}
+
+=== seq_write_64k_qd16 : 顺序写 64K 队列深度16 直写 ===
+  bw=107.26 MiB/s  iops=1716.1  lat_mean=9303.1us  wall=9.98s  eth0 rx=5.1 tx=1028.3 MiB
+  nfs: {"WRITE": {"ops": 16384, "bytes_MiB": 1026.5, "rtt_ms_sum": 378, "retrans": 16384}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}, "ACCESS": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}}
+
+=== seq_write_1m_qd16_nj4 : 顺序写 1M 4进程×深度16 直写 ===
+  bw=124.03 MiB/s  iops=124.0  lat_mean=509554.0us  wall=8.66s  eth0 rx=1.3 tx=1025.2 MiB
+  nfs: {"WRITE": {"ops": 1024, "bytes_MiB": 1024.2, "rtt_ms_sum": 33552, "retrans": 1024}, "GETATTR": {"ops": 7, "bytes_MiB": 0.0, "rtt_ms_sum": 2, "retrans": 7}, "LOOKUP": {"ops": 7, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 7}, "ACCESS": {"ops": 11, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 11}}
+
+=== seq_write_1m_qd16_nj8 : 顺序写 1M 8进程×深度16 直写 ===
+  bw=123.17 MiB/s  iops=123.2  lat_mean=971225.3us  wall=8.94s  eth0 rx=1.4 tx=1025.2 MiB
+  nfs: {"WRITE": {"ops": 1024, "bytes_MiB": 1024.2, "rtt_ms_sum": 47676, "retrans": 1024}, "GETATTR": {"ops": 10, "bytes_MiB": 0.0, "rtt_ms_sum": 17, "retrans": 10}, "LOOKUP": {"ops": 11, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 11}, "ACCESS": {"ops": 19, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 19}}
+
+=== seq_write_1m_psync : 顺序写 1M 同步IO psync 直写 ===
+  bw=110.88 MiB/s  iops=110.9  lat_mean=9011.7us  wall=9.55s  eth0 rx=1.7 tx=1025.3 MiB
+  nfs: {"WRITE": {"ops": 1024, "bytes_MiB": 1024.2, "rtt_ms_sum": 6, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}, "ACCESS": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}}
+
+=== seq_read_1m_qd1 : 顺序读 1M 队列深度1 直读 ===
+  bw=108.25 MiB/s  iops=108.2  lat_mean=9155.5us  wall=9.9s  eth0 rx=1070.9 tx=3.8 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 5, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== seq_read_1m_qd16 : 顺序读 1M 队列深度16 直读 ===
+  bw=117.81 MiB/s  iops=117.8  lat_mean=134935.9us  wall=9.15s  eth0 rx=1070.8 tx=3.0 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 42, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== seq_read_1m_qd32 : 顺序读 1M 队列深度32 直读 ===
+  bw=120.3 MiB/s  iops=120.3  lat_mean=265044.3us  wall=8.88s  eth0 rx=1070.8 tx=3.0 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 53, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== seq_read_4m_qd16 : 顺序读 4M 队列深度16 直读 ===
+  bw=120.5 MiB/s  iops=30.1  lat_mean=527017.6us  wall=8.88s  eth0 rx=1070.8 tx=3.4 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 339, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== seq_read_64k_qd16 : 顺序读 64K 队列深度16 直读 ===
+  bw=119.14 MiB/s  iops=1906.2  lat_mean=8354.2us  wall=8.98s  eth0 rx=1073.7 tx=4.7 MiB
+  nfs: {"READ": {"ops": 16384, "bytes_MiB": 2.4, "rtt_ms_sum": 1056, "retrans": 16384}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== seq_read_1m_qd16_nj4 : 顺序读 1M 4进程×深度16 直读 ===
+  bw=119.86 MiB/s  iops=119.9  lat_mean=530909.9us  wall=8.89s  eth0 rx=1070.8 tx=3.0 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 51, "retrans": 1024}, "GETATTR": {"ops": 7, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 7}, "LOOKUP": {"ops": 5, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 5}, "ACCESS": {"ops": 6, "bytes_MiB": 0.0, "rtt_ms_sum": 1, "retrans": 6}}
+
+=== seq_read_1m_qd16_nj8 : 顺序读 1M 8进程×深度16 直读 ===
+  bw=118.63 MiB/s  iops=118.6  lat_mean=1062455.0us  wall=9.0s  eth0 rx=1070.8 tx=3.4 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 109, "retrans": 1024}, "GETATTR": {"ops": 13, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 13}, "LOOKUP": {"ops": 9, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 9}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== seq_read_1m_psync : 顺序读 1M 同步IO psync 直读 ===
+  bw=109.11 MiB/s  iops=109.1  lat_mean=9163.6us  wall=9.71s  eth0 rx=1070.9 tx=3.8 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 6, "retrans": 1024}, "GETATTR": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "LOOKUP": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== rand_read_4k_qd32 : 随机读 4K 队列深度32 直读 15s ===
+  bw=13.71 MiB/s  iops=3510.3  lat_mean=9105.1us  wall=15.57s  eth0 rx=225.8 tx=12.2 MiB
+  nfs: {"READ": {"ops": 53398, "bytes_MiB": 7.7, "rtt_ms_sum": 2534, "retrans": 53398}, "GETATTR": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "LOOKUP": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== rand_write_4k_qd32 : 随机写 4K 队列深度32 直写 15s ===
+  bw=13.82 MiB/s  iops=3537.7  lat_mean=9036.4us  wall=15.99s  eth0 rx=12.5 tx=230.2 MiB
+  nfs: {"WRITE": {"ops": 54944, "bytes_MiB": 223.0, "rtt_ms_sum": 5846, "retrans": 54944}, "GETATTR": {"ops": 2, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 2}, "LOOKUP": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== buf_write_1m : 缓冲写 1M + end_fsync ===
+  bw=121.82 MiB/s  iops=121.8  lat_mean=7467.2us  wall=8.81s  eth0 rx=1.6 tx=1025.4 MiB
+  nfs: {"WRITE": {"ops": 1025, "bytes_MiB": 1024.2, "rtt_ms_sum": 13666, "retrans": 1025}, "COMMIT": {"ops": 94, "bytes_MiB": 0.0, "rtt_ms_sum": 145, "retrans": 94}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}, "ACCESS": {"ops": 4, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 4}}
+
+=== buf_read_cold_1m : 缓冲读 1M 冷缓存(drop_caches) ===
+  bw=114.54 MiB/s  iops=114.5  lat_mean=8728.2us  wall=9.7s  eth0 rx=1070.9 tx=3.5 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 42, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+=== buf_read_warm_1m : 缓冲读 1M 热缓存(刚读过) ===
+  bw=114.77 MiB/s  iops=114.8  lat_mean=8653.3us  wall=9.58s  eth0 rx=1070.9 tx=3.2 MiB
+  nfs: {"READ": {"ops": 1024, "bytes_MiB": 0.1, "rtt_ms_sum": 57, "retrans": 1024}, "GETATTR": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "LOOKUP": {"ops": 1, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 1}, "ACCESS": {"ops": 3, "bytes_MiB": 0.0, "rtt_ms_sum": 0, "retrans": 3}}
+
+SAVED C:\Users\Administrator\agentsphere-demo\fio_sfs_results_1225.json

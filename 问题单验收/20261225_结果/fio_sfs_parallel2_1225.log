@@ -1,0 +1,6 @@
+create sb2: 201 {"templateID": "eefda6e5-e222-479b-b6db-24a73fca0878", "sandboxID": "d33d406a-2945-4e6b-9b0c-9e2597abc741", "clientID": "deprecated-and-not-supported", "envdVersion": "0.6.1", "envdAccessToken": "6155
+sb2 fio: ['/usr/bin/fio', 'fio-3.33']
+== write 2-sandbox parallel: sb1=58.38 sb2=58.39 agg=116.77 MiB/s wall=18.19s
+== read 2-sandbox parallel: sb1=57.65 sb2=64.87 agg=122.52 MiB/s wall=18.22s
+SAVED C:\Users\Administrator\agentsphere-demo\fio_sfs_parallel2_1225.json
+sb2 killed d33d406a-2945-4e6b-9b0c-9e2597abc741

@@ -1,0 +1,37 @@
+{
+  "sb1": "841dd401-df39-403f-a271-33d9b83154cc",
+  "sb2": "d33d406a-2945-4e6b-9b0c-9e2597abc741",
+  "share": "23276952-f76e-11f1-b602-fa16520f410a",
+  "dirs": [
+    "/test/test1",
+    "/test/test2"
+  ],
+  "write": {
+    "sb1": {
+      "bw_MiB_s": 58.38,
+      "iops": 58.4,
+      "wall_s": 18.17
+    },
+    "sb2": {
+      "bw_MiB_s": 58.39,
+      "iops": 58.4,
+      "wall_s": 18.19
+    },
+    "wall_s": 18.19,
+    "aggregate_MiB_s": 116.77
+  },
+  "read": {
+    "sb2": {
+      "bw_MiB_s": 64.87,
+      "iops": 64.9,
+      "wall_s": 16.23
+    },
+    "sb1": {
+      "bw_MiB_s": 57.65,
+      "iops": 57.7,
+      "wall_s": 18.22
+    },
+    "wall_s": 18.22,
+    "aggregate_MiB_s": 122.52
+  }
+}
